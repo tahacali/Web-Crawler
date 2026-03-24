@@ -1,0 +1,13 @@
+{
+  "crawler_id": "1774361581_5668",
+  "status": "Finished",
+  "origin": "https://www.turkcell.com.tr/",
+  "max_depth": 3,
+  "hit_rate": 1,
+  "max_queue_capacity": 10000,
+  "max_urls_to_visit": 100,
+  "visited_count": 1,
+  "created_at": 1774361581.5543494,
+  "updated_at": 1774361581.7540348,
+  "completed_at": 1774361581.7520354
+}

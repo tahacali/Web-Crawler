@@ -1,0 +1,13 @@
+{
+  "crawler_id": "1774362787_26708",
+  "status": "Finished",
+  "origin": "https://www.aa.com.tr/tr",
+  "max_depth": 4,
+  "hit_rate": 1,
+  "max_queue_capacity": 10000,
+  "max_urls_to_visit": 100,
+  "visited_count": 100,
+  "created_at": 1774362787.2943366,
+  "updated_at": 1774362896.9932382,
+  "completed_at": 1774362896.959437
+}

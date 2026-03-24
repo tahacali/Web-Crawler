@@ -1,0 +1,9 @@
+# Recommendations for Production Deployment
+
+## Infrastructure & Scalability
+
+To transition this crawler from a single-machine prototype to a production environment, the first priority would be replacing the file-based storage layer with a proper database — PostgreSQL for structured crawler metadata and job state, and Elasticsearch (or similar inverted-index system) for the word index. This eliminates the file-lock bottleneck and enables sub-millisecond search queries over billions of indexed terms. The current thread-per-crawler model should evolve into a distributed task queue architecture using Celery with Redis as the broker, allowing crawl jobs to be distributed across multiple worker machines behind a load balancer. Each worker would pull URL batches from the queue, crawl them, and push results to the centralized search index — this naturally supports horizontal scaling by adding more workers.
+
+## Reliability & Operational Readiness
+
+For production reliability, several enhancements are essential: a `robots.txt` parser to respect site crawling policies, per-domain rate limiting (not just global) to avoid overloading individual hosts, and exponential backoff with jitter for transient failures. The resume-from-interruption capability already exists in the prototype and should be hardened with WAL-style journaling or database transactions to guarantee no data loss on crash. Monitoring should be added via Prometheus metrics (crawl rate, error rate, queue depth, index size) with Grafana dashboards and PagerDuty alerts. Finally, the API server should be deployed behind Gunicorn/uvicorn with nginx as a reverse proxy, containerized with Docker, and orchestrated via Kubernetes for auto-scaling and zero-downtime deploys. HTTPS should be enforced via Let's Encrypt, and API authentication (JWT or API keys) should be added to prevent unauthorized crawl initiation.

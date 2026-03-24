@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create and configure a new web crawler job">
+    <title>Web Crawler — Create Crawler</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="search.html" class="logo">
+                <span class="logo-icon">🕷️</span> WebCrawler
+            </a>
+            <ul class="nav-links">
+                <li><a href="search.html">Search</a></li>
+                <li><a href="crawler.html" class="active">Create Crawler</a></li>
+                <li><a href="status.html">Status</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="stats-container">
+            <div class="stat-item">
+                <span class="stat-label">URLs Visited</span>
+                <span class="stat-value" id="statVisitedUrls">—</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Words Indexed</span>
+                <span class="stat-value" id="statWordsInDb">—</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Active Crawlers</span>
+                <span class="stat-value" id="statActiveCrawlers">—</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Total Created</span>
+                <span class="stat-value" id="statTotalCrawlers">—</span>
+            </div>
+            <div class="stat-actions">
+                <button class="btn btn-danger btn-sm" id="clearDataBtn" title="Clear All Data">🗑️ Clear</button>
+                <button class="btn btn-secondary btn-sm" id="refreshStatsBtn" title="Refresh">🔄</button>
+            </div>
+        </div>
+    </div>
+
+    <main class="main">
+        <div class="card" style="max-width: 800px; margin: 0 auto;">
+            <h2 class="card-title">🚀 Create New Crawler</h2>
+
+            <form id="crawlerForm">
+                <div class="form-row">
+                    <div class="form-group flex-2">
+                        <label class="form-label" for="origin">Origin URL *</label>
+                        <input type="url" id="origin" class="form-input"
+                            placeholder="https://www.wikipedia.org/"
+                            value="https://www.wikipedia.org/"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="maxDepth">Max Depth *</label>
+                        <input type="number" id="maxDepth" class="form-input"
+                            min="1" max="1000" value="3" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="hitRate">Hit Rate (/sec)</label>
+                        <input type="number" id="hitRate" class="form-input"
+                            min="0.1" max="1000" step="0.1" value="1">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="queueCapacity">Queue Capacity</label>
+                        <input type="number" id="queueCapacity" class="form-input"
+                            min="100" max="100000" value="10000">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="maxUrlsToVisit">Max URLs</label>
+                        <input type="number" id="maxUrlsToVisit" class="form-input"
+                            min="0" max="10000" value="100">
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">
+                        🕷️ Start Crawler
+                    </button>
+                </div>
+            </form>
+
+            <div class="toast toast-success hidden" id="successMessage"></div>
+            <div class="toast toast-error hidden" id="errorMessage"></div>
+            <div class="spinner hidden" id="loadingSpinner">
+                <div class="spinner-dot"></div>
+                <div class="spinner-dot"></div>
+                <div class="spinner-dot"></div>
+                <span>Creating crawler...</span>
+            </div>
+        </div>
+
+        <!-- Recent Crawlers -->
+        <div class="card mt-3" style="max-width: 800px; margin: 1.5rem auto 0;">
+            <h2 class="card-title">📋 Recent Crawlers</h2>
+            <div id="recentCrawlers">
+                <div class="spinner">
+                    <div class="spinner-dot"></div>
+                    <div class="spinner-dot"></div>
+                    <div class="spinner-dot"></div>
+                    <span>Loading...</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-text">
+            🕷️ Web Crawler &mdash; Term Project<br>
+            Powered by Python Flask &amp; native libraries
+        </div>
+    </footer>
+
+    <script src="js/crawler.js"></script>
+</body>
+</html>

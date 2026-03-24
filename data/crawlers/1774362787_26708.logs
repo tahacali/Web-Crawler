@@ -1,0 +1,305 @@
+2026-03-24 17:33:07 - SSL contexts ready (secure + permissive fallback)
+2026-03-24 17:33:07 - Crawler thread started
+2026-03-24 17:33:07 - Loaded 401 previously visited URLs
+2026-03-24 17:33:07 - Crawling https://www.aa.com.tr/tr at depth 0
+2026-03-24 17:33:07 - Stored 326 unique words from https://www.aa.com.tr/tr
+2026-03-24 17:33:07 - Found 141 new URLs at https://www.aa.com.tr/tr
+2026-03-24 17:33:08 - Crawling https://nsosyal.com/anadoluajansi at depth 1
+2026-03-24 17:33:08 - Stored 16 unique words from https://nsosyal.com/anadoluajansi
+2026-03-24 17:33:08 - Found 6 new URLs at https://nsosyal.com/anadoluajansi
+2026-03-24 17:33:09 - Crawling https://www.facebook.com/anadoluajansi/ at depth 1
+2026-03-24 17:33:09 - Stored 2 unique words from https://www.facebook.com/anadoluajansi/
+2026-03-24 17:33:09 - Found 0 new URLs at https://www.facebook.com/anadoluajansi/
+2026-03-24 17:33:10 - Crawling https://twitter.com/anadoluajansi at depth 1
+2026-03-24 17:33:11 - Stored 26 unique words from https://twitter.com/anadoluajansi
+2026-03-24 17:33:11 - Found 6 new URLs at https://twitter.com/anadoluajansi
+2026-03-24 17:33:11 - Crawling https://www.youtube.com/user/anadoluajansi at depth 1
+2026-03-24 17:33:12 - Stored 13 unique words from https://www.youtube.com/user/anadoluajansi
+2026-03-24 17:33:12 - Found 13 new URLs at https://www.youtube.com/user/anadoluajansi
+2026-03-24 17:33:12 - Crawling https://www.instagram.com/anadoluajansi/ at depth 1
+2026-03-24 17:33:13 - Stored 6 unique words from https://www.instagram.com/anadoluajansi/
+2026-03-24 17:33:13 - Found 0 new URLs at https://www.instagram.com/anadoluajansi/
+2026-03-24 17:33:13 - Crawling https://www.aa.com.tr/en at depth 1
+2026-03-24 17:33:13 - Stored 500 unique words from https://www.aa.com.tr/en
+2026-03-24 17:33:13 - Found 118 new URLs at https://www.aa.com.tr/en
+2026-03-24 17:33:14 - Crawling https://www.aa.com.tr/ba at depth 1
+2026-03-24 17:33:15 - Stored 521 unique words from https://www.aa.com.tr/ba
+2026-03-24 17:33:15 - Found 107 new URLs at https://www.aa.com.tr/ba
+2026-03-24 17:33:15 - Crawling https://www.aa.com.tr/ru at depth 1
+2026-03-24 17:33:16 - Stored 130 unique words from https://www.aa.com.tr/ru
+2026-03-24 17:33:16 - Found 102 new URLs at https://www.aa.com.tr/ru
+2026-03-24 17:33:16 - Crawling https://www.aa.com.tr/fr at depth 1
+2026-03-24 17:33:18 - Stored 468 unique words from https://www.aa.com.tr/fr
+2026-03-24 17:33:18 - Found 102 new URLs at https://www.aa.com.tr/fr
+2026-03-24 17:33:18 - Crawling https://www.aa.com.tr/ar at depth 1
+2026-03-24 17:33:19 - Stored 120 unique words from https://www.aa.com.tr/ar
+2026-03-24 17:33:19 - Found 106 new URLs at https://www.aa.com.tr/ar
+2026-03-24 17:33:19 - Crawling https://www.aa.com.tr/kk at depth 1
+2026-03-24 17:33:20 - Stored 271 unique words from https://www.aa.com.tr/kk
+2026-03-24 17:33:20 - Found 102 new URLs at https://www.aa.com.tr/kk
+2026-03-24 17:33:20 - Crawling https://www.aa.com.tr/ks at depth 1
+2026-03-24 17:33:22 - Stored 119 unique words from https://www.aa.com.tr/ks
+2026-03-24 17:33:22 - Found 103 new URLs at https://www.aa.com.tr/ks
+2026-03-24 17:33:22 - Crawling https://www.aa.com.tr/sq at depth 1
+2026-03-24 17:33:23 - Stored 456 unique words from https://www.aa.com.tr/sq
+2026-03-24 17:33:23 - Found 101 new URLs at https://www.aa.com.tr/sq
+2026-03-24 17:33:23 - Crawling https://www.aa.com.tr/fa at depth 1
+2026-03-24 17:33:25 - Stored 119 unique words from https://www.aa.com.tr/fa
+2026-03-24 17:33:25 - Found 107 new URLs at https://www.aa.com.tr/fa
+2026-03-24 17:33:25 - Crawling https://www.aa.com.tr/mk at depth 1
+2026-03-24 17:33:27 - Stored 124 unique words from https://www.aa.com.tr/mk
+2026-03-24 17:33:27 - Found 101 new URLs at https://www.aa.com.tr/mk
+2026-03-24 17:33:27 - Crawling https://www.aa.com.tr/id at depth 1
+2026-03-24 17:33:28 - Stored 486 unique words from https://www.aa.com.tr/id
+2026-03-24 17:33:28 - Found 93 new URLs at https://www.aa.com.tr/id
+2026-03-24 17:33:28 - Crawling https://www.aa.com.tr/es at depth 1
+2026-03-24 17:33:29 - Stored 484 unique words from https://www.aa.com.tr/es
+2026-03-24 17:33:29 - Found 89 new URLs at https://www.aa.com.tr/es
+2026-03-24 17:33:29 - Crawling https://www.aa.com.tr/tr/live?id=90 at depth 1
+2026-03-24 17:33:30 - Stored 140 unique words from https://www.aa.com.tr/tr/live?id=90
+2026-03-24 17:33:30 - Found 63 new URLs at https://www.aa.com.tr/tr/live?id=90
+2026-03-24 17:33:30 - Crawling https://www.aa.com.tr/tr/live?id=68 at depth 1
+2026-03-24 17:33:31 - Stored 132 unique words from https://www.aa.com.tr/tr/live?id=68
+2026-03-24 17:33:31 - Found 62 new URLs at https://www.aa.com.tr/tr/live?id=68
+2026-03-24 17:33:31 - Crawling https://www.aa.com.tr/tr/gundem at depth 1
+2026-03-24 17:33:32 - Stored 217 unique words from https://www.aa.com.tr/tr/gundem
+2026-03-24 17:33:32 - Found 70 new URLs at https://www.aa.com.tr/tr/gundem
+2026-03-24 17:33:32 - Crawling https://www.aa.com.tr/tr/dunya at depth 1
+2026-03-24 17:33:33 - Stored 260 unique words from https://www.aa.com.tr/tr/dunya
+2026-03-24 17:33:33 - Found 74 new URLs at https://www.aa.com.tr/tr/dunya
+2026-03-24 17:33:33 - Crawling https://www.aa.com.tr/tr/ekonomi at depth 1
+2026-03-24 17:33:35 - Stored 235 unique words from https://www.aa.com.tr/tr/ekonomi
+2026-03-24 17:33:35 - Found 73 new URLs at https://www.aa.com.tr/tr/ekonomi
+2026-03-24 17:33:35 - Crawling https://www.aa.com.tr/tr/spor at depth 1
+2026-03-24 17:33:37 - Stored 239 unique words from https://www.aa.com.tr/tr/spor
+2026-03-24 17:33:37 - Found 72 new URLs at https://www.aa.com.tr/tr/spor
+2026-03-24 17:33:37 - Crawling https://www.aa.com.tr/tr/analiz at depth 1
+2026-03-24 17:33:38 - Stored 256 unique words from https://www.aa.com.tr/tr/analiz
+2026-03-24 17:33:38 - Found 71 new URLs at https://www.aa.com.tr/tr/analiz
+2026-03-24 17:33:38 - Crawling https://www.aa.com.tr/tr/kultur at depth 1
+2026-03-24 17:33:39 - Stored 237 unique words from https://www.aa.com.tr/tr/kultur
+2026-03-24 17:33:39 - Found 70 new URLs at https://www.aa.com.tr/tr/kultur
+2026-03-24 17:33:39 - Crawling https://www.aa.com.tr/tr/info/infographic/0 at depth 1
+2026-03-24 17:33:40 - Stored 165 unique words from https://www.aa.com.tr/tr/info/infographic/0
+2026-03-24 17:33:40 - Found 62 new URLs at https://www.aa.com.tr/tr/info/infographic/0
+2026-03-24 17:33:40 - Crawling https://www.aa.com.tr/tr/podcast at depth 1
+2026-03-24 17:33:42 - Stored 207 unique words from https://www.aa.com.tr/tr/podcast
+2026-03-24 17:33:42 - Found 68 new URLs at https://www.aa.com.tr/tr/podcast
+2026-03-24 17:33:42 - Crawling https://www.aa.com.tr/tr/vgc/video-galeri/0 at depth 1
+2026-03-24 17:33:43 - Stored 403 unique words from https://www.aa.com.tr/tr/vgc/video-galeri/0
+2026-03-24 17:33:43 - Found 145 new URLs at https://www.aa.com.tr/tr/vgc/video-galeri/0
+2026-03-24 17:33:43 - Crawling https://www.aa.com.tr/tr/pgc/foto-galeri/0 at depth 1
+2026-03-24 17:33:44 - Stored 476 unique words from https://www.aa.com.tr/tr/pgc/foto-galeri/0
+2026-03-24 17:33:44 - Found 184 new URLs at https://www.aa.com.tr/tr/pgc/foto-galeri/0
+2026-03-24 17:33:44 - Crawling https://www.aa.com.tr/tr/futbol at depth 1
+2026-03-24 17:33:45 - Stored 252 unique words from https://www.aa.com.tr/tr/futbol
+2026-03-24 17:33:45 - Found 65 new URLs at https://www.aa.com.tr/tr/futbol
+2026-03-24 17:33:45 - Crawling https://www.aa.com.tr/tr/basketbol at depth 1
+2026-03-24 17:33:46 - Stored 220 unique words from https://www.aa.com.tr/tr/basketbol
+2026-03-24 17:33:46 - Found 64 new URLs at https://www.aa.com.tr/tr/basketbol
+2026-03-24 17:33:47 - Crawling https://www.aa.com.tr/tr/dunyadan-spor at depth 1
+2026-03-24 17:33:48 - Stored 231 unique words from https://www.aa.com.tr/tr/dunyadan-spor
+2026-03-24 17:33:48 - Found 63 new URLs at https://www.aa.com.tr/tr/dunyadan-spor
+2026-03-24 17:33:48 - Crawling https://www.aa.com.tr/tr/cvg/Video/Category/220 at depth 1
+2026-03-24 17:33:48 - Stored 233 unique words from https://www.aa.com.tr/tr/cvg/Video/Category/220
+2026-03-24 17:33:48 - Found 65 new URLs at https://www.aa.com.tr/tr/cvg/Video/Category/220
+2026-03-24 17:33:49 - Crawling https://www.aa.com.tr/tr/cvg/Video/Category/222 at depth 1
+2026-03-24 17:33:49 - Stored 146 unique words from https://www.aa.com.tr/tr/cvg/Video/Category/222
+2026-03-24 17:33:49 - Found 49 new URLs at https://www.aa.com.tr/tr/cvg/Video/Category/222
+2026-03-24 17:33:50 - Crawling https://www.aa.com.tr/tr/cvg/Video/Category/223 at depth 1
+2026-03-24 17:33:50 - Stored 153 unique words from https://www.aa.com.tr/tr/cvg/Video/Category/223
+2026-03-24 17:33:50 - Found 52 new URLs at https://www.aa.com.tr/tr/cvg/Video/Category/223
+2026-03-24 17:33:51 - Crawling https://www.aa.com.tr/tr/cvg/Video/Category/224 at depth 1
+2026-03-24 17:33:51 - Stored 149 unique words from https://www.aa.com.tr/tr/cvg/Video/Category/224
+2026-03-24 17:33:51 - Found 47 new URLs at https://www.aa.com.tr/tr/cvg/Video/Category/224
+2026-03-24 17:33:52 - Crawling https://www.aa.com.tr/tr/portre at depth 1
+2026-03-24 17:33:52 - Stored 222 unique words from https://www.aa.com.tr/tr/portre
+2026-03-24 17:33:52 - Found 58 new URLs at https://www.aa.com.tr/tr/portre
+2026-03-24 17:33:53 - Crawling https://www.aa.com.tr/tr/politika at depth 1
+2026-03-24 17:33:53 - Stored 222 unique words from https://www.aa.com.tr/tr/politika
+2026-03-24 17:33:53 - Found 57 new URLs at https://www.aa.com.tr/tr/politika
+2026-03-24 17:33:54 - Crawling https://www.aa.com.tr/tr/bilim-teknoloji at depth 1
+2026-03-24 17:33:55 - Stored 256 unique words from https://www.aa.com.tr/tr/bilim-teknoloji
+2026-03-24 17:33:55 - Found 56 new URLs at https://www.aa.com.tr/tr/bilim-teknoloji
+2026-03-24 17:33:55 - Crawling https://www.aa.com.tr/tr/egitim at depth 1
+2026-03-24 17:33:56 - Stored 206 unique words from https://www.aa.com.tr/tr/egitim
+2026-03-24 17:33:56 - Found 55 new URLs at https://www.aa.com.tr/tr/egitim
+2026-03-24 17:33:56 - Crawling https://www.aa.com.tr/tr/yasam at depth 1
+2026-03-24 17:33:57 - Stored 253 unique words from https://www.aa.com.tr/tr/yasam
+2026-03-24 17:33:57 - Found 54 new URLs at https://www.aa.com.tr/tr/yasam
+2026-03-24 17:33:57 - Crawling https://www.aa.com.tr/tr/saglik at depth 1
+2026-03-24 17:33:58 - Stored 240 unique words from https://www.aa.com.tr/tr/saglik
+2026-03-24 17:33:58 - Found 53 new URLs at https://www.aa.com.tr/tr/saglik
+2026-03-24 17:33:58 - Crawling https://www.aa.com.tr/tr/sirkethaberleri at depth 1
+2026-03-24 17:33:59 - Stored 292 unique words from https://www.aa.com.tr/tr/sirkethaberleri
+2026-03-24 17:33:59 - Found 91 new URLs at https://www.aa.com.tr/tr/sirkethaberleri
+2026-03-24 17:33:59 - Crawling http://aafinans.com at depth 1
+2026-03-24 17:34:01 - Stored 5 unique words from http://aafinans.com
+2026-03-24 17:34:01 - Found 0 new URLs at http://aafinans.com
+2026-03-24 17:34:01 - Crawling http://www.anadoluimages.com/Account/SetLanguage?culture=tr-TR&returnUrl=/ at depth 1
+2026-03-24 17:34:01 - Stored 185 unique words from http://www.anadoluimages.com/Account/SetLanguage?culture=tr-TR&returnUrl=/
+2026-03-24 17:34:01 - Found 64 new URLs at http://www.anadoluimages.com/Account/SetLanguage?culture=tr-TR&returnUrl=/
+2026-03-24 17:34:02 - Crawling https://www.aa.com.tr/tr/enerjiterminali at depth 1
+2026-03-24 17:34:02 - Stored 455 unique words from https://www.aa.com.tr/tr/enerjiterminali
+2026-03-24 17:34:02 - Found 181 new URLs at https://www.aa.com.tr/tr/enerjiterminali
+2026-03-24 17:34:03 - Crawling https://www.aa.com.tr/tr/haberakademisi at depth 1
+2026-03-24 17:34:04 - Stored 130 unique words from https://www.aa.com.tr/tr/haberakademisi
+2026-03-24 17:34:04 - Found 64 new URLs at https://www.aa.com.tr/tr/haberakademisi
+2026-03-24 17:34:04 - Crawling https://www.aa.com.tr/tr/yesilhat at depth 1
+2026-03-24 17:34:04 - Stored 176 unique words from https://www.aa.com.tr/tr/yesilhat
+2026-03-24 17:34:04 - Found 44 new URLs at https://www.aa.com.tr/tr/yesilhat
+2026-03-24 17:34:05 - Crawling https://www.aa.com.tr/tr/ayrimcilikhatti at depth 1
+2026-03-24 17:34:06 - Stored 155 unique words from https://www.aa.com.tr/tr/ayrimcilikhatti
+2026-03-24 17:34:06 - Found 40 new URLs at https://www.aa.com.tr/tr/ayrimcilikhatti
+2026-03-24 17:34:06 - Crawling https://www.aa.com.tr/tr/teyithatti at depth 1
+2026-03-24 17:34:07 - Stored 135 unique words from https://www.aa.com.tr/tr/teyithatti
+2026-03-24 17:34:07 - Found 43 new URLs at https://www.aa.com.tr/tr/teyithatti
+2026-03-24 17:34:07 - Crawling https://kariyer.aa.com.tr/?language=0 at depth 1
+2026-03-24 17:34:08 - Stored 1216 unique words from https://kariyer.aa.com.tr/?language=0
+2026-03-24 17:34:08 - Found 25 new URLs at https://kariyer.aa.com.tr/?language=0
+2026-03-24 17:34:08 - Crawling https://www.aa.com.tr/tr/kurumsal-haberler at depth 1
+2026-03-24 17:34:09 - Stored 196 unique words from https://www.aa.com.tr/tr/kurumsal-haberler
+2026-03-24 17:34:09 - Found 43 new URLs at https://www.aa.com.tr/tr/kurumsal-haberler
+2026-03-24 17:34:09 - Crawling https://www.aa.com.tr/tr/dunya/israilin-lubnana-duzenledigi-saldirilarda-21-kisi-hayatini-kaybetti/3876714 at depth 1
+2026-03-24 17:34:10 - Stored 504 unique words from https://www.aa.com.tr/tr/dunya/israilin-lubnana-duzenledigi-saldirilarda-21-kisi-hayatini-kaybetti/3876714
+2026-03-24 17:34:10 - Found 56 new URLs at https://www.aa.com.tr/tr/dunya/israilin-lubnana-duzenledigi-saldirilarda-21-kisi-hayatini-kaybetti/3876714
+2026-03-24 17:34:10 - Crawling https://www.aa.com.tr/tr/dunya/iran-kizilayi-abd-israil-saldirilarinda-62-bin-440-konut-ve-19-bin-187-ticari-birim-zarar-gordu/3876935 at depth 1
+2026-03-24 17:34:11 - Stored 351 unique words from https://www.aa.com.tr/tr/dunya/iran-kizilayi-abd-israil-saldirilarinda-62-bin-440-konut-ve-19-bin-187-ticari-birim-zarar-gordu/3876935
+2026-03-24 17:34:11 - Found 47 new URLs at https://www.aa.com.tr/tr/dunya/iran-kizilayi-abd-israil-saldirilarinda-62-bin-440-konut-ve-19-bin-187-ticari-birim-zarar-gordu/3876935
+2026-03-24 17:34:11 - Crawling https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/3876747 at depth 1
+2026-03-24 17:34:12 - Stored 338 unique words from https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/3876747
+2026-03-24 17:34:12 - Found 45 new URLs at https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/3876747
+2026-03-24 17:34:12 - Crawling https://www.aa.com.tr/tr/egitim/okullarda-ilk-ders-finansal-okuryazarlik-oldu/3876746 at depth 1
+2026-03-24 17:34:13 - Stored 398 unique words from https://www.aa.com.tr/tr/egitim/okullarda-ilk-ders-finansal-okuryazarlik-oldu/3876746
+2026-03-24 17:34:13 - Found 49 new URLs at https://www.aa.com.tr/tr/egitim/okullarda-ilk-ders-finansal-okuryazarlik-oldu/3876746
+2026-03-24 17:34:13 - Crawling https://www.aa.com.tr/tr/gundem/turkiyede-bu-yil-600-milyon-fidanin-toprakla-bulusturulmasi-hedefleniyor/3876828 at depth 1
+2026-03-24 17:34:14 - Stored 322 unique words from https://www.aa.com.tr/tr/gundem/turkiyede-bu-yil-600-milyon-fidanin-toprakla-bulusturulmasi-hedefleniyor/3876828
+2026-03-24 17:34:14 - Found 42 new URLs at https://www.aa.com.tr/tr/gundem/turkiyede-bu-yil-600-milyon-fidanin-toprakla-bulusturulmasi-hedefleniyor/3876828
+2026-03-24 17:34:14 - Crawling https://www.aa.com.tr/tr/gundem/yagisli-hava-bu-hafta-da-yurdu-terk-etmeyecek/3877224 at depth 1
+2026-03-24 17:34:15 - Stored 259 unique words from https://www.aa.com.tr/tr/gundem/yagisli-hava-bu-hafta-da-yurdu-terk-etmeyecek/3877224
+2026-03-24 17:34:15 - Found 46 new URLs at https://www.aa.com.tr/tr/gundem/yagisli-hava-bu-hafta-da-yurdu-terk-etmeyecek/3877224
+2026-03-24 17:34:15 - Crawling https://www.aa.com.tr/tr/analiz/netanyahunun-sonsuz-savas-konsepti-orta-doguyu-cikmaza-surukluyor/3876869 at depth 1
+2026-03-24 17:34:16 - Stored 512 unique words from https://www.aa.com.tr/tr/analiz/netanyahunun-sonsuz-savas-konsepti-orta-doguyu-cikmaza-surukluyor/3876869
+2026-03-24 17:34:16 - Found 48 new URLs at https://www.aa.com.tr/tr/analiz/netanyahunun-sonsuz-savas-konsepti-orta-doguyu-cikmaza-surukluyor/3876869
+2026-03-24 17:34:17 - Crawling https://www.aa.com.tr/tr/ekonomi/hurmuz-bogazindan-23-gunde-gecen-gemi-sayisi-savas-oncesi-bir-gunluk-seviyeye-denk-geldi/3876860 at depth 1
+2026-03-24 17:34:17 - Stored 395 unique words from https://www.aa.com.tr/tr/ekonomi/hurmuz-bogazindan-23-gunde-gecen-gemi-sayisi-savas-oncesi-bir-gunluk-seviyeye-denk-geldi/3876860
+2026-03-24 17:34:17 - Found 48 new URLs at https://www.aa.com.tr/tr/ekonomi/hurmuz-bogazindan-23-gunde-gecen-gemi-sayisi-savas-oncesi-bir-gunluk-seviyeye-denk-geldi/3876860
+2026-03-24 17:34:18 - Crawling https://www.aa.com.tr/tr/dosya-haber/dosya-korfezde-savasin-bilancosu/3872477 at depth 1
+2026-03-24 17:34:18 - Stored 393 unique words from https://www.aa.com.tr/tr/dosya-haber/dosya-korfezde-savasin-bilancosu/3872477
+2026-03-24 17:34:18 - Found 56 new URLs at https://www.aa.com.tr/tr/dosya-haber/dosya-korfezde-savasin-bilancosu/3872477
+2026-03-24 17:34:19 - Crawling https://www.aa.com.tr/tr/dosya-haber at depth 1
+2026-03-24 17:34:19 - Stored 215 unique words from https://www.aa.com.tr/tr/dosya-haber
+2026-03-24 17:34:19 - Found 42 new URLs at https://www.aa.com.tr/tr/dosya-haber
+2026-03-24 17:34:20 - Crawling https://www.aa.com.tr/tr/futbol/trabzonspor-gol-sayisinda-sampiyonluk-sezonunun-onunde/3876892 at depth 1
+2026-03-24 17:34:20 - Stored 246 unique words from https://www.aa.com.tr/tr/futbol/trabzonspor-gol-sayisinda-sampiyonluk-sezonunun-onunde/3876892
+2026-03-24 17:34:20 - Found 46 new URLs at https://www.aa.com.tr/tr/futbol/trabzonspor-gol-sayisinda-sampiyonluk-sezonunun-onunde/3876892
+2026-03-24 17:34:21 - Crawling https://www.aa.com.tr/tr/gundem/artan-yagislar-kurakliktan-etkilenen-van-golu-havzasi-icin-umut-oldu/3876846 at depth 1
+2026-03-24 17:34:21 - Stored 312 unique words from https://www.aa.com.tr/tr/gundem/artan-yagislar-kurakliktan-etkilenen-van-golu-havzasi-icin-umut-oldu/3876846
+2026-03-24 17:34:21 - Found 49 new URLs at https://www.aa.com.tr/tr/gundem/artan-yagislar-kurakliktan-etkilenen-van-golu-havzasi-icin-umut-oldu/3876846
+2026-03-24 17:34:22 - Crawling https://www.aa.com.tr/tr/gundem/boralar-operasyonlara-zorlu-egitimle-hazirlaniyor/3876831 at depth 1
+2026-03-24 17:34:22 - Stored 314 unique words from https://www.aa.com.tr/tr/gundem/boralar-operasyonlara-zorlu-egitimle-hazirlaniyor/3876831
+2026-03-24 17:34:22 - Found 47 new URLs at https://www.aa.com.tr/tr/gundem/boralar-operasyonlara-zorlu-egitimle-hazirlaniyor/3876831
+2026-03-24 17:34:23 - Crawling https://www.aa.com.tr/tr/pg/foto-galeri/israil-ordusu-lubnanin-cesitli-bolgelerine-hava-saldirisi-duzenledi at depth 1
+2026-03-24 17:34:23 - Stored 263 unique words from https://www.aa.com.tr/tr/pg/foto-galeri/israil-ordusu-lubnanin-cesitli-bolgelerine-hava-saldirisi-duzenledi
+2026-03-24 17:34:23 - Found 60 new URLs at https://www.aa.com.tr/tr/pg/foto-galeri/israil-ordusu-lubnanin-cesitli-bolgelerine-hava-saldirisi-duzenledi
+2026-03-24 17:34:24 - Crawling https://www.aa.com.tr/tr/pg/foto-galeri/artan-yagislar-kurakliktan-etkilenen-van-golu-havzasi-icin-umut-oldu at depth 1
+2026-03-24 17:34:24 - Stored 262 unique words from https://www.aa.com.tr/tr/pg/foto-galeri/artan-yagislar-kurakliktan-etkilenen-van-golu-havzasi-icin-umut-oldu
+2026-03-24 17:34:24 - Found 60 new URLs at https://www.aa.com.tr/tr/pg/foto-galeri/artan-yagislar-kurakliktan-etkilenen-van-golu-havzasi-icin-umut-oldu
+2026-03-24 17:34:25 - Crawling https://www.aa.com.tr/tr/pg/foto-galeri/boralar-operasyonlara-zorlu-egitimle-hazirlaniyor at depth 1
+2026-03-24 17:34:25 - Stored 291 unique words from https://www.aa.com.tr/tr/pg/foto-galeri/boralar-operasyonlara-zorlu-egitimle-hazirlaniyor
+2026-03-24 17:34:25 - Found 60 new URLs at https://www.aa.com.tr/tr/pg/foto-galeri/boralar-operasyonlara-zorlu-egitimle-hazirlaniyor
+2026-03-24 17:34:26 - Crawling https://www.aa.com.tr/tr/gundem/teyit-hatti/2684685 at depth 1
+2026-03-24 17:34:26 - Stored 135 unique words from https://www.aa.com.tr/tr/gundem/teyit-hatti/2684685
+2026-03-24 17:34:26 - Found 43 new URLs at https://www.aa.com.tr/tr/gundem/teyit-hatti/2684685
+2026-03-24 17:34:27 - Crawling https://www.aa.com.tr/tr/gundem/yesil-hat/2669965 at depth 1
+2026-03-24 17:34:28 - Stored 176 unique words from https://www.aa.com.tr/tr/gundem/yesil-hat/2669965
+2026-03-24 17:34:28 - Found 44 new URLs at https://www.aa.com.tr/tr/gundem/yesil-hat/2669965
+2026-03-24 17:34:28 - Crawling https://www.aa.com.tr/tr/gundem/ayrimcilik-hatti/2683221 at depth 1
+2026-03-24 17:34:29 - Stored 155 unique words from https://www.aa.com.tr/tr/gundem/ayrimcilik-hatti/2683221
+2026-03-24 17:34:29 - Found 40 new URLs at https://www.aa.com.tr/tr/gundem/ayrimcilik-hatti/2683221
+2026-03-24 17:34:29 - Crawling https://www.aa.com.tr/tr/dosya-haber/dosya-memleket-sofrasi/3833231 at depth 1
+2026-03-24 17:34:30 - Stored 819 unique words from https://www.aa.com.tr/tr/dosya-haber/dosya-memleket-sofrasi/3833231
+2026-03-24 17:34:30 - Found 116 new URLs at https://www.aa.com.tr/tr/dosya-haber/dosya-memleket-sofrasi/3833231
+2026-03-24 17:34:30 - Crawling https://www.aa.com.tr/tr/dosya-haber/dosya-gida-guvenligi/3869330 at depth 1
+2026-03-24 17:34:30 - Stored 268 unique words from https://www.aa.com.tr/tr/dosya-haber/dosya-gida-guvenligi/3869330
+2026-03-24 17:34:30 - Found 45 new URLs at https://www.aa.com.tr/tr/dosya-haber/dosya-gida-guvenligi/3869330
+2026-03-24 17:34:31 - Crawling https://www.aa.com.tr/tr/dosya-haber/dosya-tarimda-dijital-cag/3856308 at depth 1
+2026-03-24 17:34:32 - Stored 410 unique words from https://www.aa.com.tr/tr/dosya-haber/dosya-tarimda-dijital-cag/3856308
+2026-03-24 17:34:32 - Found 54 new URLs at https://www.aa.com.tr/tr/dosya-haber/dosya-tarimda-dijital-cag/3856308
+2026-03-24 17:34:32 - Crawling https://www.aa.com.tr/tr/politika/cumhurbaskanligi-kabinesi-toplandi/3877269 at depth 1
+2026-03-24 17:34:32 - Stored 192 unique words from https://www.aa.com.tr/tr/politika/cumhurbaskanligi-kabinesi-toplandi/3877269
+2026-03-24 17:34:32 - Found 44 new URLs at https://www.aa.com.tr/tr/politika/cumhurbaskanligi-kabinesi-toplandi/3877269
+2026-03-24 17:34:33 - Crawling https://www.aa.com.tr/tr/ekonomi/enerji-ve-tabii-kaynaklar-bakani-bayraktar-aa-editor-masasina-konuk-olacak/3877214 at depth 1
+2026-03-24 17:34:33 - Stored 214 unique words from https://www.aa.com.tr/tr/ekonomi/enerji-ve-tabii-kaynaklar-bakani-bayraktar-aa-editor-masasina-konuk-olacak/3877214
+2026-03-24 17:34:33 - Found 46 new URLs at https://www.aa.com.tr/tr/ekonomi/enerji-ve-tabii-kaynaklar-bakani-bayraktar-aa-editor-masasina-konuk-olacak/3877214
+2026-03-24 17:34:34 - Crawling https://www.aa.com.tr/tr/dunya/irandan-yapilan-misilleme-nedeniyle-tel-avivde-6-kisi-yaralandi/3876682 at depth 1
+2026-03-24 17:34:35 - Stored 357 unique words from https://www.aa.com.tr/tr/dunya/irandan-yapilan-misilleme-nedeniyle-tel-avivde-6-kisi-yaralandi/3876682
+2026-03-24 17:34:35 - Found 58 new URLs at https://www.aa.com.tr/tr/dunya/irandan-yapilan-misilleme-nedeniyle-tel-avivde-6-kisi-yaralandi/3876682
+2026-03-24 17:34:35 - Crawling https://www.aa.com.tr/tr/dunya/abdnin-iraka-duzenledigi-hava-saldirisinda-15-hasdi-sabi-mensubu-oldu/3876744 at depth 1
+2026-03-24 17:34:35 - Stored 233 unique words from https://www.aa.com.tr/tr/dunya/abdnin-iraka-duzenledigi-hava-saldirisinda-15-hasdi-sabi-mensubu-oldu/3876744
+2026-03-24 17:34:35 - Found 44 new URLs at https://www.aa.com.tr/tr/dunya/abdnin-iraka-duzenledigi-hava-saldirisinda-15-hasdi-sabi-mensubu-oldu/3876744
+2026-03-24 17:34:36 - Crawling https://www.aa.com.tr/tr/vg/video-galeri/202632416323_cumhurbaskanligi-kabinesi-toplandi/0 at depth 1
+2026-03-24 17:34:37 - Stored 237 unique words from https://www.aa.com.tr/tr/vg/video-galeri/202632416323_cumhurbaskanligi-kabinesi-toplandi/0
+2026-03-24 17:34:37 - Found 59 new URLs at https://www.aa.com.tr/tr/vg/video-galeri/202632416323_cumhurbaskanligi-kabinesi-toplandi/0
+2026-03-24 17:34:37 - Crawling https://www.aa.com.tr/tr/vg/video-galeri/besiciler-kuzu-ve-oglak-dogumlarinda-zorlu-mucadele-veriyor/0 at depth 1
+2026-03-24 17:34:38 - Stored 244 unique words from https://www.aa.com.tr/tr/vg/video-galeri/besiciler-kuzu-ve-oglak-dogumlarinda-zorlu-mucadele-veriyor/0
+2026-03-24 17:34:38 - Found 58 new URLs at https://www.aa.com.tr/tr/vg/video-galeri/besiciler-kuzu-ve-oglak-dogumlarinda-zorlu-mucadele-veriyor/0
+2026-03-24 17:34:38 - Crawling https://www.aa.com.tr/tr/vg/video-galeri/yonetmen-nacer-khemir-sinemanin-hakikatle-iliskisini-ve-kulturel-yetimlik-kavramini-anlatti/0 at depth 1
+2026-03-24 17:34:38 - Stored 250 unique words from https://www.aa.com.tr/tr/vg/video-galeri/yonetmen-nacer-khemir-sinemanin-hakikatle-iliskisini-ve-kulturel-yetimlik-kavramini-anlatti/0
+2026-03-24 17:34:38 - Found 57 new URLs at https://www.aa.com.tr/tr/vg/video-galeri/yonetmen-nacer-khemir-sinemanin-hakikatle-iliskisini-ve-kulturel-yetimlik-kavramini-anlatti/0
+2026-03-24 17:34:39 - Crawling https://www.aa.com.tr/tr/vg/video-galeri/deneyap-teknoloji-atolyeleri-gelecegin-teknoloji-yildizlarini-ariyor/0 at depth 1
+2026-03-24 17:34:39 - Stored 238 unique words from https://www.aa.com.tr/tr/vg/video-galeri/deneyap-teknoloji-atolyeleri-gelecegin-teknoloji-yildizlarini-ariyor/0
+2026-03-24 17:34:39 - Found 56 new URLs at https://www.aa.com.tr/tr/vg/video-galeri/deneyap-teknoloji-atolyeleri-gelecegin-teknoloji-yildizlarini-ariyor/0
+2026-03-24 17:34:40 - Crawling https://www.aa.com.tr/tr/vg/video-galeri/bakan-fidan-korfez-isbirligi-konseyi-uyesi-ulkelerin-buyukelcileri-ile-urdun-un-ankara-buyukelcisini-kabul-etti/0 at depth 1
+2026-03-24 17:34:40 - Stored 236 unique words from https://www.aa.com.tr/tr/vg/video-galeri/bakan-fidan-korfez-isbirligi-konseyi-uyesi-ulkelerin-buyukelcileri-ile-urdun-un-ankara-buyukelcisini-kabul-etti/0
+2026-03-24 17:34:40 - Found 55 new URLs at https://www.aa.com.tr/tr/vg/video-galeri/bakan-fidan-korfez-isbirligi-konseyi-uyesi-ulkelerin-buyukelcileri-ile-urdun-un-ankara-buyukelcisini-kabul-etti/0
+2026-03-24 17:34:41 - Crawling https://www.aa.com.tr/tr/vg/video-galeri/abd-ve-israilin-irana-yonelik-saldirilari-suruyor/0 at depth 1
+2026-03-24 17:34:41 - Stored 242 unique words from https://www.aa.com.tr/tr/vg/video-galeri/abd-ve-israilin-irana-yonelik-saldirilari-suruyor/0
+2026-03-24 17:34:41 - Found 54 new URLs at https://www.aa.com.tr/tr/vg/video-galeri/abd-ve-israilin-irana-yonelik-saldirilari-suruyor/0
+2026-03-24 17:34:42 - Crawling https://www.aa.com.tr/tr/vg/video-galeri/cumhurbaskani-erdogan-memleketi-rize-de-komsularinin-bayramini-kutladi/0 at depth 1
+2026-03-24 17:34:42 - Stored 235 unique words from https://www.aa.com.tr/tr/vg/video-galeri/cumhurbaskani-erdogan-memleketi-rize-de-komsularinin-bayramini-kutladi/0
+2026-03-24 17:34:42 - Found 53 new URLs at https://www.aa.com.tr/tr/vg/video-galeri/cumhurbaskani-erdogan-memleketi-rize-de-komsularinin-bayramini-kutladi/0
+2026-03-24 17:34:43 - Crawling https://www.aa.com.tr/tr/yasam/turk-kizilay-konukevi-sakinleri-sanatsal-faaliyetlerle-hayatlarina-renk-katiyor/3876994 at depth 1
+2026-03-24 17:34:43 - Stored 351 unique words from https://www.aa.com.tr/tr/yasam/turk-kizilay-konukevi-sakinleri-sanatsal-faaliyetlerle-hayatlarina-renk-katiyor/3876994
+2026-03-24 17:34:43 - Found 48 new URLs at https://www.aa.com.tr/tr/yasam/turk-kizilay-konukevi-sakinleri-sanatsal-faaliyetlerle-hayatlarina-renk-katiyor/3876994
+2026-03-24 17:34:44 - Crawling https://www.aa.com.tr/tr/yasam/doktor-uc-kardes-babalariyla-ayni-hastanede-gorev-yapiyor/3876852 at depth 1
+2026-03-24 17:34:45 - Stored 273 unique words from https://www.aa.com.tr/tr/yasam/doktor-uc-kardes-babalariyla-ayni-hastanede-gorev-yapiyor/3876852
+2026-03-24 17:34:45 - Found 49 new URLs at https://www.aa.com.tr/tr/yasam/doktor-uc-kardes-babalariyla-ayni-hastanede-gorev-yapiyor/3876852
+2026-03-24 17:34:45 - Crawling https://www.aa.com.tr/tr/spor/zayiflamak-icin-basladigi-sporu-30-yildir-yasam-bicimi-haline-getirdi/3876853 at depth 1
+2026-03-24 17:34:46 - Stored 283 unique words from https://www.aa.com.tr/tr/spor/zayiflamak-icin-basladigi-sporu-30-yildir-yasam-bicimi-haline-getirdi/3876853
+2026-03-24 17:34:46 - Found 50 new URLs at https://www.aa.com.tr/tr/spor/zayiflamak-icin-basladigi-sporu-30-yildir-yasam-bicimi-haline-getirdi/3876853
+2026-03-24 17:34:46 - Crawling https://www.aa.com.tr/tr/yasam/besiciler-kuzu-ve-oglak-dogumlarinda-zorlu-mucadele-veriyor/3876963 at depth 1
+2026-03-24 17:34:47 - Stored 283 unique words from https://www.aa.com.tr/tr/yasam/besiciler-kuzu-ve-oglak-dogumlarinda-zorlu-mucadele-veriyor/3876963
+2026-03-24 17:34:47 - Found 44 new URLs at https://www.aa.com.tr/tr/yasam/besiciler-kuzu-ve-oglak-dogumlarinda-zorlu-mucadele-veriyor/3876963
+2026-03-24 17:34:47 - Crawling https://www.aa.com.tr/tr/yasam/bu-kafenin-musterileri-minyatur-insaat-sahasinda-is-makineleriyle-oynuyor/3877035 at depth 1
+2026-03-24 17:34:47 - Stored 353 unique words from https://www.aa.com.tr/tr/yasam/bu-kafenin-musterileri-minyatur-insaat-sahasinda-is-makineleriyle-oynuyor/3877035
+2026-03-24 17:34:47 - Found 47 new URLs at https://www.aa.com.tr/tr/yasam/bu-kafenin-musterileri-minyatur-insaat-sahasinda-is-makineleriyle-oynuyor/3877035
+2026-03-24 17:34:48 - Crawling https://www.aa.com.tr/tr/ekonomi/biyomedikal-muhendisi-devlet-destegiyle-yazilim-firmasi-kurdu/3877036 at depth 1
+2026-03-24 17:34:48 - Stored 269 unique words from https://www.aa.com.tr/tr/ekonomi/biyomedikal-muhendisi-devlet-destegiyle-yazilim-firmasi-kurdu/3877036
+2026-03-24 17:34:48 - Found 48 new URLs at https://www.aa.com.tr/tr/ekonomi/biyomedikal-muhendisi-devlet-destegiyle-yazilim-firmasi-kurdu/3877036
+2026-03-24 17:34:49 - Crawling https://www.aa.com.tr/tr/spor/kayagin-ozel-ikizleri-fransadan-6-madalyayla-memleketlerine-dondu/3877062 at depth 1
+2026-03-24 17:34:49 - Stored 289 unique words from https://www.aa.com.tr/tr/spor/kayagin-ozel-ikizleri-fransadan-6-madalyayla-memleketlerine-dondu/3877062
+2026-03-24 17:34:49 - Found 50 new URLs at https://www.aa.com.tr/tr/spor/kayagin-ozel-ikizleri-fransadan-6-madalyayla-memleketlerine-dondu/3877062
+2026-03-24 17:34:50 - Crawling https://www.aa.com.tr/tr/analiz/abdnin-irana-kara-operasyonu-ihtimali-riskler-ve-maliyetler/3876893 at depth 1
+2026-03-24 17:34:50 - Stored 442 unique words from https://www.aa.com.tr/tr/analiz/abdnin-irana-kara-operasyonu-ihtimali-riskler-ve-maliyetler/3876893
+2026-03-24 17:34:50 - Found 49 new URLs at https://www.aa.com.tr/tr/analiz/abdnin-irana-kara-operasyonu-ihtimali-riskler-ve-maliyetler/3876893
+2026-03-24 17:34:51 - Crawling https://www.aa.com.tr/tr/analiz/beyaz-kitada-kalici-bir-turk-ussune-dogru-turkiyenin-bilim-diplomasisi/3875488 at depth 1
+2026-03-24 17:34:51 - Stored 358 unique words from https://www.aa.com.tr/tr/analiz/beyaz-kitada-kalici-bir-turk-ussune-dogru-turkiyenin-bilim-diplomasisi/3875488
+2026-03-24 17:34:51 - Found 46 new URLs at https://www.aa.com.tr/tr/analiz/beyaz-kitada-kalici-bir-turk-ussune-dogru-turkiyenin-bilim-diplomasisi/3875488
+2026-03-24 17:34:52 - Crawling https://www.aa.com.tr/tr/analiz/turkiyenin-made-in-eu-kapsamina-girmesi-ne-anlama-geliyor/3872713 at depth 1
+2026-03-24 17:34:53 - Stored 391 unique words from https://www.aa.com.tr/tr/analiz/turkiyenin-made-in-eu-kapsamina-girmesi-ne-anlama-geliyor/3872713
+2026-03-24 17:34:53 - Found 41 new URLs at https://www.aa.com.tr/tr/analiz/turkiyenin-made-in-eu-kapsamina-girmesi-ne-anlama-geliyor/3872713
+2026-03-24 17:34:53 - Crawling https://www.aa.com.tr/tr/analiz/avrupa-nin-enerji-gelecegi-rusya-gazindan-cikis-ve-hurmuz-krizi/3871098 at depth 1
+2026-03-24 17:34:53 - Stored 469 unique words from https://www.aa.com.tr/tr/analiz/avrupa-nin-enerji-gelecegi-rusya-gazindan-cikis-ve-hurmuz-krizi/3871098
+2026-03-24 17:34:53 - Found 43 new URLs at https://www.aa.com.tr/tr/analiz/avrupa-nin-enerji-gelecegi-rusya-gazindan-cikis-ve-hurmuz-krizi/3871098
+2026-03-24 17:34:54 - Crawling https://1920kosusu.com/ at depth 1
+2026-03-24 17:34:54 - Stored 104 unique words from https://1920kosusu.com/
+2026-03-24 17:34:54 - Found 5 new URLs at https://1920kosusu.com/
+2026-03-24 17:34:55 - Crawling https://www.aa.com.tr/tr/info/infografik/0 at depth 1
+2026-03-24 17:34:55 - Stored 165 unique words from https://www.aa.com.tr/tr/info/infografik/0
+2026-03-24 17:34:55 - Found 36 new URLs at https://www.aa.com.tr/tr/info/infografik/0
+2026-03-24 17:34:56 - Crawling https://www.aa.com.tr/tr/info/infografik/51014 at depth 1
+2026-03-24 17:34:56 - Stored 169 unique words from https://www.aa.com.tr/tr/info/infografik/51014
+2026-03-24 17:34:56 - Found 37 new URLs at https://www.aa.com.tr/tr/info/infografik/51014
+2026-03-24 17:34:56 - Reached max URL limit (100). Stopping.
+2026-03-24 17:34:56 - Crawl completed successfully

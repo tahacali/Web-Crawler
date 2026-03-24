@@ -1,0 +1,13 @@
+{
+  "crawler_id": "1774361368_16716",
+  "status": "Finished",
+  "origin": "https://www.wikipedia.org/",
+  "max_depth": 3,
+  "hit_rate": 1,
+  "max_queue_capacity": 10000,
+  "max_urls_to_visit": 100,
+  "visited_count": 100,
+  "created_at": 1774361368.157094,
+  "updated_at": 1774361546.8569202,
+  "completed_at": 1774361546.8179028
+}

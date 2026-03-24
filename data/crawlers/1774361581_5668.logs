@@ -1,0 +1,7 @@
+2026-03-24 17:13:01 - SSL contexts ready (secure + permissive fallback)
+2026-03-24 17:13:01 - Crawler thread started
+2026-03-24 17:13:01 - Loaded 100 previously visited URLs
+2026-03-24 17:13:01 - Crawling https://www.turkcell.com.tr/ at depth 0
+2026-03-24 17:13:01 - Stored 911 unique words from https://www.turkcell.com.tr/
+2026-03-24 17:13:01 - Found 0 new URLs at https://www.turkcell.com.tr/
+2026-03-24 17:13:01 - Crawl completed successfully

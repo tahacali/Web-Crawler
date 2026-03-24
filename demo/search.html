@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Search indexed web content discovered by the crawler">
+    <title>Web Crawler — Search</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="search.html" class="logo">
+                <span class="logo-icon">🕷️</span> WebCrawler
+            </a>
+            <ul class="nav-links">
+                <li><a href="search.html" class="active">Search</a></li>
+                <li><a href="crawler.html">Create Crawler</a></li>
+                <li><a href="status.html">Status</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <div class="search-hero">
+            <h1 class="search-title">Web Crawler</h1>
+            <p class="search-subtitle">Search through crawled & indexed web content</p>
+
+            <form class="search-form" id="searchForm">
+                <div class="search-input-wrapper">
+                    <span class="search-icon">🔍</span>
+                    <input
+                        type="text"
+                        class="search-input"
+                        id="searchInput"
+                        placeholder="Search crawled content..."
+                        autocomplete="off"
+                        required
+                    >
+                </div>
+                <div class="search-buttons">
+                    <button type="submit" class="btn btn-primary btn-lg">Search</button>
+                    <button type="button" class="btn btn-secondary btn-lg" id="luckyBtn">🍀 I'm Feeling Lucky</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="results-container hidden" id="resultsContainer">
+            <div class="results-info" id="resultsInfo"></div>
+            <div id="resultsList"></div>
+            <div class="pagination" id="pagination"></div>
+        </div>
+
+        <div class="spinner hidden" id="loadingSpinner">
+            <div class="spinner-dot"></div>
+            <div class="spinner-dot"></div>
+            <div class="spinner-dot"></div>
+            <span>Searching...</span>
+        </div>
+
+        <div class="toast toast-error hidden" id="errorMessage"></div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-text">
+            🕷️ Web Crawler &mdash; Term Project<br>
+            Powered by Python Flask &amp; native libraries
+        </div>
+    </footer>
+
+    <script src="js/search.js"></script>
+</body>
+</html>

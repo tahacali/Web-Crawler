@@ -1,0 +1,381 @@
+2026-03-24 17:09:28 - SSL contexts ready (secure + permissive fallback)
+2026-03-24 17:09:28 - Crawler thread started
+2026-03-24 17:09:28 - No visited-URLs file found, starting fresh
+2026-03-24 17:09:28 - Crawling https://www.wikipedia.org/ at depth 0
+2026-03-24 17:09:28 - Stored 318 unique words from https://www.wikipedia.org/
+2026-03-24 17:09:28 - Found 364 new URLs at https://www.wikipedia.org/
+2026-03-24 17:09:29 - Crawling https://en.wikipedia.org/ at depth 1
+2026-03-24 17:09:29 - Stored 823 unique words from https://en.wikipedia.org/
+2026-03-24 17:09:29 - Found 619 new URLs at https://en.wikipedia.org/
+2026-03-24 17:09:30 - Crawling https://ja.wikipedia.org/ at depth 1
+2026-03-24 17:09:31 - Stored 48 unique words from https://ja.wikipedia.org/
+2026-03-24 17:09:31 - Found 341 new URLs at https://ja.wikipedia.org/
+2026-03-24 17:09:31 - Crawling https://de.wikipedia.org/ at depth 1
+2026-03-24 17:09:31 - Stored 543 unique words from https://de.wikipedia.org/
+2026-03-24 17:09:31 - Found 205 new URLs at https://de.wikipedia.org/
+2026-03-24 17:09:32 - Crawling https://ru.wikipedia.org/ at depth 1
+2026-03-24 17:09:33 - Stored 62 unique words from https://ru.wikipedia.org/
+2026-03-24 17:09:33 - Found 295 new URLs at https://ru.wikipedia.org/
+2026-03-24 17:09:33 - Crawling https://fr.wikipedia.org/ at depth 1
+2026-03-24 17:09:34 - Stored 758 unique words from https://fr.wikipedia.org/
+2026-03-24 17:09:34 - Found 579 new URLs at https://fr.wikipedia.org/
+2026-03-24 17:09:34 - Crawling https://es.wikipedia.org/ at depth 1
+2026-03-24 17:09:35 - Stored 575 unique words from https://es.wikipedia.org/
+2026-03-24 17:09:35 - Found 340 new URLs at https://es.wikipedia.org/
+2026-03-24 17:09:35 - Crawling https://it.wikipedia.org/ at depth 1
+2026-03-24 17:09:36 - Stored 962 unique words from https://it.wikipedia.org/
+2026-03-24 17:09:36 - Found 369 new URLs at https://it.wikipedia.org/
+2026-03-24 17:09:36 - Crawling https://zh.wikipedia.org/ at depth 1
+2026-03-24 17:09:38 - Stored 216 unique words from https://zh.wikipedia.org/
+2026-03-24 17:09:38 - Found 602 new URLs at https://zh.wikipedia.org/
+2026-03-24 17:09:38 - Crawling https://pt.wikipedia.org/ at depth 1
+2026-03-24 17:09:39 - Stored 669 unique words from https://pt.wikipedia.org/
+2026-03-24 17:09:39 - Found 638 new URLs at https://pt.wikipedia.org/
+2026-03-24 17:09:39 - Crawling https://pl.wikipedia.org/ at depth 1
+2026-03-24 17:09:40 - Stored 482 unique words from https://pl.wikipedia.org/
+2026-03-24 17:09:40 - Found 268 new URLs at https://pl.wikipedia.org/
+2026-03-24 17:09:40 - Crawling https://ar.wikipedia.org/ at depth 1
+2026-03-24 17:09:41 - Stored 37 unique words from https://ar.wikipedia.org/
+2026-03-24 17:09:41 - Found 336 new URLs at https://ar.wikipedia.org/
+2026-03-24 17:09:41 - Crawling https://fa.wikipedia.org/ at depth 1
+2026-03-24 17:09:42 - Stored 61 unique words from https://fa.wikipedia.org/
+2026-03-24 17:09:42 - Found 444 new URLs at https://fa.wikipedia.org/
+2026-03-24 17:09:42 - Crawling https://arz.wikipedia.org/ at depth 1
+2026-03-24 17:09:44 - Stored 232 unique words from https://arz.wikipedia.org/
+2026-03-24 17:09:44 - Found 598 new URLs at https://arz.wikipedia.org/
+2026-03-24 17:09:44 - Crawling https://nl.wikipedia.org/ at depth 1
+2026-03-24 17:09:45 - Stored 720 unique words from https://nl.wikipedia.org/
+2026-03-24 17:09:45 - Found 530 new URLs at https://nl.wikipedia.org/
+2026-03-24 17:09:45 - Crawling https://ceb.wikipedia.org/ at depth 1
+2026-03-24 17:09:46 - Stored 377 unique words from https://ceb.wikipedia.org/
+2026-03-24 17:09:46 - Found 155 new URLs at https://ceb.wikipedia.org/
+2026-03-24 17:09:46 - Crawling https://sv.wikipedia.org/ at depth 1
+2026-03-24 17:09:48 - Stored 672 unique words from https://sv.wikipedia.org/
+2026-03-24 17:09:48 - Found 619 new URLs at https://sv.wikipedia.org/
+2026-03-24 17:09:48 - Crawling https://uk.wikipedia.org/ at depth 1
+2026-03-24 17:09:48 - Stored 44 unique words from https://uk.wikipedia.org/
+2026-03-24 17:09:48 - Found 318 new URLs at https://uk.wikipedia.org/
+2026-03-24 17:09:49 - Crawling https://vi.wikipedia.org/ at depth 1
+2026-03-24 17:09:50 - Stored 222 unique words from https://vi.wikipedia.org/
+2026-03-24 17:09:50 - Found 349 new URLs at https://vi.wikipedia.org/
+2026-03-24 17:09:50 - Crawling https://war.wikipedia.org/ at depth 1
+2026-03-24 17:09:51 - Stored 617 unique words from https://war.wikipedia.org/
+2026-03-24 17:09:51 - Found 607 new URLs at https://war.wikipedia.org/
+2026-03-24 17:09:51 - Crawling https://af.wikipedia.org/ at depth 1
+2026-03-24 17:09:52 - Stored 649 unique words from https://af.wikipedia.org/
+2026-03-24 17:09:52 - Found 401 new URLs at https://af.wikipedia.org/
+2026-03-24 17:09:52 - Crawling https://sq.wikipedia.org/ at depth 1
+2026-03-24 17:09:53 - Stored 507 unique words from https://sq.wikipedia.org/
+2026-03-24 17:09:53 - Found 506 new URLs at https://sq.wikipedia.org/
+2026-03-24 17:09:53 - Crawling https://ast.wikipedia.org/ at depth 1
+2026-03-24 17:09:55 - Stored 481 unique words from https://ast.wikipedia.org/
+2026-03-24 17:09:55 - Found 314 new URLs at https://ast.wikipedia.org/
+2026-03-24 17:09:55 - Crawling https://az.wikipedia.org/ at depth 1
+2026-03-24 17:09:56 - Stored 257 unique words from https://az.wikipedia.org/
+2026-03-24 17:09:56 - Found 266 new URLs at https://az.wikipedia.org/
+2026-03-24 17:09:57 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:09:57 - Crawling https://bg.wikipedia.org/ at depth 1
+2026-03-24 17:09:58 - Stored 236 unique words from https://bg.wikipedia.org/
+2026-03-24 17:09:58 - Found 588 new URLs at https://bg.wikipedia.org/
+2026-03-24 17:09:59 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:09:59 - Crawling https://zh-min-nan.wikipedia.org/ at depth 1
+2026-03-24 17:10:00 - Stored 236 unique words from https://zh-min-nan.wikipedia.org/
+2026-03-24 17:10:00 - Found 270 new URLs at https://zh-min-nan.wikipedia.org/
+2026-03-24 17:10:01 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:01 - Crawling https://bn.wikipedia.org/ at depth 1
+2026-03-24 17:10:01 - Stored 31 unique words from https://bn.wikipedia.org/
+2026-03-24 17:10:01 - Found 450 new URLs at https://bn.wikipedia.org/
+2026-03-24 17:10:02 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:02 - Crawling https://be.wikipedia.org/ at depth 1
+2026-03-24 17:10:03 - Stored 27 unique words from https://be.wikipedia.org/
+2026-03-24 17:10:03 - Found 235 new URLs at https://be.wikipedia.org/
+2026-03-24 17:10:04 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:04 - Crawling https://ca.wikipedia.org/ at depth 1
+2026-03-24 17:10:05 - Stored 639 unique words from https://ca.wikipedia.org/
+2026-03-24 17:10:05 - Found 560 new URLs at https://ca.wikipedia.org/
+2026-03-24 17:10:06 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:06 - Crawling https://cs.wikipedia.org/ at depth 1
+2026-03-24 17:10:07 - Stored 500 unique words from https://cs.wikipedia.org/
+2026-03-24 17:10:07 - Found 604 new URLs at https://cs.wikipedia.org/
+2026-03-24 17:10:08 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:08 - Crawling https://cy.wikipedia.org/ at depth 1
+2026-03-24 17:10:09 - Stored 726 unique words from https://cy.wikipedia.org/
+2026-03-24 17:10:09 - Found 540 new URLs at https://cy.wikipedia.org/
+2026-03-24 17:10:10 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:10 - Crawling https://da.wikipedia.org/ at depth 1
+2026-03-24 17:10:11 - Stored 742 unique words from https://da.wikipedia.org/
+2026-03-24 17:10:11 - Found 691 new URLs at https://da.wikipedia.org/
+2026-03-24 17:10:12 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:12 - Crawling https://et.wikipedia.org/ at depth 1
+2026-03-24 17:10:13 - Stored 648 unique words from https://et.wikipedia.org/
+2026-03-24 17:10:13 - Found 619 new URLs at https://et.wikipedia.org/
+2026-03-24 17:10:14 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:14 - Crawling https://el.wikipedia.org/ at depth 1
+2026-03-24 17:10:15 - Stored 245 unique words from https://el.wikipedia.org/
+2026-03-24 17:10:15 - Found 496 new URLs at https://el.wikipedia.org/
+2026-03-24 17:10:16 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:16 - Crawling https://eo.wikipedia.org/ at depth 1
+2026-03-24 17:10:17 - Stored 839 unique words from https://eo.wikipedia.org/
+2026-03-24 17:10:17 - Found 616 new URLs at https://eo.wikipedia.org/
+2026-03-24 17:10:18 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:18 - Crawling https://eu.wikipedia.org/ at depth 1
+2026-03-24 17:10:19 - Stored 665 unique words from https://eu.wikipedia.org/
+2026-03-24 17:10:19 - Found 504 new URLs at https://eu.wikipedia.org/
+2026-03-24 17:10:20 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:20 - Crawling https://gl.wikipedia.org/ at depth 1
+2026-03-24 17:10:21 - Stored 365 unique words from https://gl.wikipedia.org/
+2026-03-24 17:10:21 - Found 192 new URLs at https://gl.wikipedia.org/
+2026-03-24 17:10:22 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:22 - Crawling https://ko.wikipedia.org/ at depth 1
+2026-03-24 17:10:23 - Stored 48 unique words from https://ko.wikipedia.org/
+2026-03-24 17:10:23 - Found 272 new URLs at https://ko.wikipedia.org/
+2026-03-24 17:10:24 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:24 - Crawling https://hy.wikipedia.org/ at depth 1
+2026-03-24 17:10:24 - Stored 231 unique words from https://hy.wikipedia.org/
+2026-03-24 17:10:24 - Found 540 new URLs at https://hy.wikipedia.org/
+2026-03-24 17:10:25 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:25 - Crawling https://hi.wikipedia.org/ at depth 1
+2026-03-24 17:10:27 - Stored 214 unique words from https://hi.wikipedia.org/
+2026-03-24 17:10:27 - Found 778 new URLs at https://hi.wikipedia.org/
+2026-03-24 17:10:28 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:28 - Crawling https://hr.wikipedia.org/ at depth 1
+2026-03-24 17:10:28 - Stored 597 unique words from https://hr.wikipedia.org/
+2026-03-24 17:10:28 - Found 533 new URLs at https://hr.wikipedia.org/
+2026-03-24 17:10:29 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:29 - Crawling https://id.wikipedia.org/ at depth 1
+2026-03-24 17:10:30 - Stored 781 unique words from https://id.wikipedia.org/
+2026-03-24 17:10:30 - Found 618 new URLs at https://id.wikipedia.org/
+2026-03-24 17:10:31 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:31 - Crawling https://he.wikipedia.org/ at depth 1
+2026-03-24 17:10:32 - Stored 234 unique words from https://he.wikipedia.org/
+2026-03-24 17:10:32 - Found 624 new URLs at https://he.wikipedia.org/
+2026-03-24 17:10:33 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:33 - Crawling https://ka.wikipedia.org/ at depth 1
+2026-03-24 17:10:34 - Stored 233 unique words from https://ka.wikipedia.org/
+2026-03-24 17:10:34 - Found 549 new URLs at https://ka.wikipedia.org/
+2026-03-24 17:10:35 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:35 - Crawling https://lld.wikipedia.org/ at depth 1
+2026-03-24 17:10:36 - Stored 536 unique words from https://lld.wikipedia.org/
+2026-03-24 17:10:36 - Found 498 new URLs at https://lld.wikipedia.org/
+2026-03-24 17:10:37 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:37 - Crawling https://la.wikipedia.org/ at depth 1
+2026-03-24 17:10:38 - Stored 958 unique words from https://la.wikipedia.org/
+2026-03-24 17:10:38 - Found 648 new URLs at https://la.wikipedia.org/
+2026-03-24 17:10:39 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:39 - Crawling https://lv.wikipedia.org/ at depth 1
+2026-03-24 17:10:40 - Stored 246 unique words from https://lv.wikipedia.org/
+2026-03-24 17:10:40 - Found 217 new URLs at https://lv.wikipedia.org/
+2026-03-24 17:10:41 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:41 - Crawling https://lt.wikipedia.org/ at depth 1
+2026-03-24 17:10:42 - Stored 455 unique words from https://lt.wikipedia.org/
+2026-03-24 17:10:42 - Found 212 new URLs at https://lt.wikipedia.org/
+2026-03-24 17:10:43 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:43 - Crawling https://hu.wikipedia.org/ at depth 1
+2026-03-24 17:10:44 - Stored 529 unique words from https://hu.wikipedia.org/
+2026-03-24 17:10:44 - Found 632 new URLs at https://hu.wikipedia.org/
+2026-03-24 17:10:45 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:45 - Crawling https://mk.wikipedia.org/ at depth 1
+2026-03-24 17:10:46 - Stored 47 unique words from https://mk.wikipedia.org/
+2026-03-24 17:10:46 - Found 385 new URLs at https://mk.wikipedia.org/
+2026-03-24 17:10:47 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:48 - Crawling https://mg.wikipedia.org/ at depth 1
+2026-03-24 17:10:48 - Stored 823 unique words from https://mg.wikipedia.org/
+2026-03-24 17:10:48 - Found 535 new URLs at https://mg.wikipedia.org/
+2026-03-24 17:10:49 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:49 - Crawling https://mr.wikipedia.org/ at depth 1
+2026-03-24 17:10:50 - Stored 253 unique words from https://mr.wikipedia.org/
+2026-03-24 17:10:50 - Found 755 new URLs at https://mr.wikipedia.org/
+2026-03-24 17:10:51 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:51 - Crawling https://ms.wikipedia.org/ at depth 1
+2026-03-24 17:10:52 - Stored 1099 unique words from https://ms.wikipedia.org/
+2026-03-24 17:10:52 - Found 962 new URLs at https://ms.wikipedia.org/
+2026-03-24 17:10:53 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:54 - Crawling https://min.wikipedia.org/ at depth 1
+2026-03-24 17:10:54 - Stored 520 unique words from https://min.wikipedia.org/
+2026-03-24 17:10:54 - Found 274 new URLs at https://min.wikipedia.org/
+2026-03-24 17:10:55 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:56 - Crawling https://my.wikipedia.org/ at depth 1
+2026-03-24 17:10:57 - Stored 74 unique words from https://my.wikipedia.org/
+2026-03-24 17:10:57 - Found 353 new URLs at https://my.wikipedia.org/
+2026-03-24 17:10:58 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:58 - Crawling https://no.wikipedia.org/ at depth 1
+2026-03-24 17:10:58 - Stored 693 unique words from https://no.wikipedia.org/
+2026-03-24 17:10:58 - Found 509 new URLs at https://no.wikipedia.org/
+2026-03-24 17:10:59 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:10:59 - Crawling https://nn.wikipedia.org/ at depth 1
+2026-03-24 17:11:01 - Stored 620 unique words from https://nn.wikipedia.org/
+2026-03-24 17:11:01 - Found 515 new URLs at https://nn.wikipedia.org/
+2026-03-24 17:11:02 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:02 - Crawling https://ce.wikipedia.org/ at depth 1
+2026-03-24 17:11:03 - Stored 36 unique words from https://ce.wikipedia.org/
+2026-03-24 17:11:03 - Found 256 new URLs at https://ce.wikipedia.org/
+2026-03-24 17:11:04 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:04 - Crawling https://uz.wikipedia.org/ at depth 1
+2026-03-24 17:11:05 - Stored 608 unique words from https://uz.wikipedia.org/
+2026-03-24 17:11:05 - Found 267 new URLs at https://uz.wikipedia.org/
+2026-03-24 17:11:06 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:06 - Crawling https://kk.wikipedia.org/ at depth 1
+2026-03-24 17:11:07 - Stored 59 unique words from https://kk.wikipedia.org/
+2026-03-24 17:11:07 - Found 228 new URLs at https://kk.wikipedia.org/
+2026-03-24 17:11:08 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:08 - Crawling https://ro.wikipedia.org/ at depth 1
+2026-03-24 17:11:09 - Stored 739 unique words from https://ro.wikipedia.org/
+2026-03-24 17:11:09 - Found 729 new URLs at https://ro.wikipedia.org/
+2026-03-24 17:11:10 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:10 - Crawling https://simple.wikipedia.org/ at depth 1
+2026-03-24 17:11:11 - Stored 649 unique words from https://simple.wikipedia.org/
+2026-03-24 17:11:11 - Found 322 new URLs at https://simple.wikipedia.org/
+2026-03-24 17:11:12 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:12 - Crawling https://sk.wikipedia.org/ at depth 1
+2026-03-24 17:11:13 - Stored 354 unique words from https://sk.wikipedia.org/
+2026-03-24 17:11:13 - Found 452 new URLs at https://sk.wikipedia.org/
+2026-03-24 17:11:14 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:14 - Crawling https://sl.wikipedia.org/ at depth 1
+2026-03-24 17:11:15 - Stored 612 unique words from https://sl.wikipedia.org/
+2026-03-24 17:11:15 - Found 303 new URLs at https://sl.wikipedia.org/
+2026-03-24 17:11:16 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:16 - Crawling https://sr.wikipedia.org/ at depth 1
+2026-03-24 17:11:17 - Stored 59 unique words from https://sr.wikipedia.org/
+2026-03-24 17:11:17 - Found 342 new URLs at https://sr.wikipedia.org/
+2026-03-24 17:11:18 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:18 - Crawling https://sh.wikipedia.org/ at depth 1
+2026-03-24 17:11:18 - Stored 840 unique words from https://sh.wikipedia.org/
+2026-03-24 17:11:18 - Found 581 new URLs at https://sh.wikipedia.org/
+2026-03-24 17:11:19 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:20 - Crawling https://fi.wikipedia.org/ at depth 1
+2026-03-24 17:11:21 - Stored 620 unique words from https://fi.wikipedia.org/
+2026-03-24 17:11:21 - Found 549 new URLs at https://fi.wikipedia.org/
+2026-03-24 17:11:22 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:22 - Crawling https://sw.wikipedia.org/ at depth 1
+2026-03-24 17:11:23 - Stored 711 unique words from https://sw.wikipedia.org/
+2026-03-24 17:11:23 - Found 536 new URLs at https://sw.wikipedia.org/
+2026-03-24 17:11:24 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:24 - Crawling https://ta.wikipedia.org/ at depth 1
+2026-03-24 17:11:25 - Stored 224 unique words from https://ta.wikipedia.org/
+2026-03-24 17:11:25 - Found 614 new URLs at https://ta.wikipedia.org/
+2026-03-24 17:11:26 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:26 - Crawling https://tt.wikipedia.org/ at depth 1
+2026-03-24 17:11:27 - Stored 42 unique words from https://tt.wikipedia.org/
+2026-03-24 17:11:27 - Found 306 new URLs at https://tt.wikipedia.org/
+2026-03-24 17:11:28 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:28 - Crawling https://te.wikipedia.org/ at depth 1
+2026-03-24 17:11:29 - Stored 224 unique words from https://te.wikipedia.org/
+2026-03-24 17:11:29 - Found 580 new URLs at https://te.wikipedia.org/
+2026-03-24 17:11:30 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:30 - Crawling https://th.wikipedia.org/ at depth 1
+2026-03-24 17:11:31 - Stored 55 unique words from https://th.wikipedia.org/
+2026-03-24 17:11:31 - Found 252 new URLs at https://th.wikipedia.org/
+2026-03-24 17:11:32 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:32 - Crawling https://tg.wikipedia.org/ at depth 1
+2026-03-24 17:11:33 - Stored 57 unique words from https://tg.wikipedia.org/
+2026-03-24 17:11:33 - Found 211 new URLs at https://tg.wikipedia.org/
+2026-03-24 17:11:34 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:34 - Crawling https://azb.wikipedia.org/ at depth 1
+2026-03-24 17:11:34 - Stored 35 unique words from https://azb.wikipedia.org/
+2026-03-24 17:11:34 - Found 273 new URLs at https://azb.wikipedia.org/
+2026-03-24 17:11:35 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:35 - Crawling https://tr.wikipedia.org/ at depth 1
+2026-03-24 17:11:36 - Stored 492 unique words from https://tr.wikipedia.org/
+2026-03-24 17:11:36 - Found 562 new URLs at https://tr.wikipedia.org/
+2026-03-24 17:11:37 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:37 - Crawling https://ur.wikipedia.org/ at depth 1
+2026-03-24 17:11:38 - Stored 12 unique words from https://ur.wikipedia.org/
+2026-03-24 17:11:38 - Found 237 new URLs at https://ur.wikipedia.org/
+2026-03-24 17:11:39 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:39 - Crawling https://zh-yue.wikipedia.org/ at depth 1
+2026-03-24 17:11:40 - Stored 83 unique words from https://zh-yue.wikipedia.org/
+2026-03-24 17:11:40 - Found 305 new URLs at https://zh-yue.wikipedia.org/
+2026-03-24 17:11:41 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:41 - Crawling https://ace.wikipedia.org/ at depth 1
+2026-03-24 17:11:42 - Stored 530 unique words from https://ace.wikipedia.org/
+2026-03-24 17:11:42 - Found 560 new URLs at https://ace.wikipedia.org/
+2026-03-24 17:11:43 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:43 - Crawling https://als.wikipedia.org/ at depth 1
+2026-03-24 17:11:44 - Stored 427 unique words from https://als.wikipedia.org/
+2026-03-24 17:11:44 - Found 203 new URLs at https://als.wikipedia.org/
+2026-03-24 17:11:45 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:45 - Crawling https://am.wikipedia.org/ at depth 1
+2026-03-24 17:11:46 - Stored 274 unique words from https://am.wikipedia.org/
+2026-03-24 17:11:46 - Found 477 new URLs at https://am.wikipedia.org/
+2026-03-24 17:11:47 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:47 - Crawling https://an.wikipedia.org/ at depth 1
+2026-03-24 17:11:48 - Stored 684 unique words from https://an.wikipedia.org/
+2026-03-24 17:11:48 - Found 589 new URLs at https://an.wikipedia.org/
+2026-03-24 17:11:49 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:49 - Crawling https://hyw.wikipedia.org/ at depth 1
+2026-03-24 17:11:50 - Stored 242 unique words from https://hyw.wikipedia.org/
+2026-03-24 17:11:50 - Found 501 new URLs at https://hyw.wikipedia.org/
+2026-03-24 17:11:51 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:51 - Crawling https://gor.wikipedia.org/ at depth 1
+2026-03-24 17:11:52 - Stored 558 unique words from https://gor.wikipedia.org/
+2026-03-24 17:11:52 - Found 499 new URLs at https://gor.wikipedia.org/
+2026-03-24 17:11:53 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:53 - Crawling https://ban.wikipedia.org/ at depth 1
+2026-03-24 17:11:54 - Stored 706 unique words from https://ban.wikipedia.org/
+2026-03-24 17:11:54 - Found 707 new URLs at https://ban.wikipedia.org/
+2026-03-24 17:11:55 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:55 - Crawling https://bjn.wikipedia.org/ at depth 1
+2026-03-24 17:11:57 - Stored 624 unique words from https://bjn.wikipedia.org/
+2026-03-24 17:11:57 - Found 717 new URLs at https://bjn.wikipedia.org/
+2026-03-24 17:11:58 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:58 - Crawling https://map-bms.wikipedia.org/ at depth 1
+2026-03-24 17:11:58 - Stored 665 unique words from https://map-bms.wikipedia.org/
+2026-03-24 17:11:58 - Found 587 new URLs at https://map-bms.wikipedia.org/
+2026-03-24 17:11:59 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:11:59 - Crawling https://ba.wikipedia.org/ at depth 1
+2026-03-24 17:12:00 - Stored 33 unique words from https://ba.wikipedia.org/
+2026-03-24 17:12:00 - Found 272 new URLs at https://ba.wikipedia.org/
+2026-03-24 17:12:01 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:12:01 - Crawling https://be-tarask.wikipedia.org/ at depth 1
+2026-03-24 17:12:02 - Stored 29 unique words from https://be-tarask.wikipedia.org/
+2026-03-24 17:12:02 - Found 222 new URLs at https://be-tarask.wikipedia.org/
+2026-03-24 17:12:03 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:12:03 - Crawling https://bcl.wikipedia.org/ at depth 1
+2026-03-24 17:12:04 - Stored 510 unique words from https://bcl.wikipedia.org/
+2026-03-24 17:12:04 - Found 181 new URLs at https://bcl.wikipedia.org/
+2026-03-24 17:12:05 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:12:05 - Crawling https://bpy.wikipedia.org/ at depth 1
+2026-03-24 17:12:06 - Stored 35 unique words from https://bpy.wikipedia.org/
+2026-03-24 17:12:06 - Found 280 new URLs at https://bpy.wikipedia.org/
+2026-03-24 17:12:07 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:12:07 - Crawling https://bar.wikipedia.org/ at depth 1
+2026-03-24 17:12:08 - Stored 349 unique words from https://bar.wikipedia.org/
+2026-03-24 17:12:08 - Found 115 new URLs at https://bar.wikipedia.org/
+2026-03-24 17:12:09 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:12:09 - Crawling https://bs.wikipedia.org/ at depth 1
+2026-03-24 17:12:10 - Stored 497 unique words from https://bs.wikipedia.org/
+2026-03-24 17:12:10 - Found 242 new URLs at https://bs.wikipedia.org/
+2026-03-24 17:12:11 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:12:11 - Crawling https://br.wikipedia.org/ at depth 1
+2026-03-24 17:12:12 - Stored 636 unique words from https://br.wikipedia.org/
+2026-03-24 17:12:12 - Found 503 new URLs at https://br.wikipedia.org/
+2026-03-24 17:12:13 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:12:13 - Crawling https://cv.wikipedia.org/ at depth 1
+2026-03-24 17:12:14 - Stored 57 unique words from https://cv.wikipedia.org/
+2026-03-24 17:12:14 - Found 231 new URLs at https://cv.wikipedia.org/
+2026-03-24 17:12:15 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:12:15 - Crawling https://dag.wikipedia.org/ at depth 1
+2026-03-24 17:12:16 - Stored 506 unique words from https://dag.wikipedia.org/
+2026-03-24 17:12:16 - Found 461 new URLs at https://dag.wikipedia.org/
+2026-03-24 17:12:17 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:12:17 - Crawling https://ary.wikipedia.org/ at depth 1
+2026-03-24 17:12:18 - Stored 225 unique words from https://ary.wikipedia.org/
+2026-03-24 17:12:18 - Found 573 new URLs at https://ary.wikipedia.org/
+2026-03-24 17:12:19 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:12:19 - Crawling https://nv.wikipedia.org/ at depth 1
+2026-03-24 17:12:20 - Stored 91 unique words from https://nv.wikipedia.org/
+2026-03-24 17:12:20 - Found 147 new URLs at https://nv.wikipedia.org/
+2026-03-24 17:12:21 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:12:21 - Crawling https://eml.wikipedia.org/ at depth 1
+2026-03-24 17:12:22 - Stored 473 unique words from https://eml.wikipedia.org/
+2026-03-24 17:12:22 - Found 582 new URLs at https://eml.wikipedia.org/
+2026-03-24 17:12:23 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:12:23 - Crawling https://hif.wikipedia.org/ at depth 1
+2026-03-24 17:12:24 - Stored 738 unique words from https://hif.wikipedia.org/
+2026-03-24 17:12:24 - Found 536 new URLs at https://hif.wikipedia.org/
+2026-03-24 17:12:25 - Queue full — back-pressure active, pausing URL discovery
+2026-03-24 17:12:25 - Crawling https://fo.wikipedia.org/ at depth 1
+2026-03-24 17:12:26 - Stored 533 unique words from https://fo.wikipedia.org/
+2026-03-24 17:12:26 - Found 647 new URLs at https://fo.wikipedia.org/
+2026-03-24 17:12:26 - Reached max URL limit (100). Stopping.
+2026-03-24 17:12:26 - Crawl completed successfully

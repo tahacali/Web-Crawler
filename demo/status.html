@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Monitor active and completed crawler jobs">
+    <title>Web Crawler — Status</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="search.html" class="logo">
+                <span class="logo-icon">🕷️</span> WebCrawler
+            </a>
+            <ul class="nav-links">
+                <li><a href="search.html">Search</a></li>
+                <li><a href="crawler.html">Create Crawler</a></li>
+                <li><a href="status.html" class="active">Status</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="stats-container">
+            <div class="stat-item">
+                <span class="stat-label">URLs Visited</span>
+                <span class="stat-value" id="statVisitedUrls">—</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Words Indexed</span>
+                <span class="stat-value" id="statWordsInDb">—</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Active Crawlers</span>
+                <span class="stat-value" id="statActiveCrawlers">—</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Total Created</span>
+                <span class="stat-value" id="statTotalCrawlers">—</span>
+            </div>
+            <div class="stat-actions">
+                <button class="btn btn-secondary btn-sm" id="refreshBtn" title="Refresh Now">🔄 Refresh</button>
+            </div>
+        </div>
+    </div>
+
+    <main class="main">
+        <div class="card">
+            <h2 class="card-title">📊 Crawler Status Monitor</h2>
+            <p style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 1.5rem;">
+                Auto-refreshes every 3 seconds while crawlers are active
+            </p>
+            <div id="crawlerList" class="crawler-list">
+                <div class="spinner">
+                    <div class="spinner-dot"></div>
+                    <div class="spinner-dot"></div>
+                    <div class="spinner-dot"></div>
+                    <span>Loading crawlers...</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-text">
+            🕷️ Web Crawler &mdash; Term Project<br>
+            Powered by Python Flask &amp; native libraries
+        </div>
+    </footer>
+
+    <script src="js/status.js"></script>
+</body>
+</html>

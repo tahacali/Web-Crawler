@@ -1,0 +1,905 @@
+2026-03-24 17:15:37 - SSL contexts ready (secure + permissive fallback)
+2026-03-24 17:15:37 - Crawler thread started
+2026-03-24 17:15:37 - Loaded 101 previously visited URLs
+2026-03-24 17:15:37 - Crawling https://tr.tradingview.com/ at depth 0
+2026-03-24 17:15:38 - Stored 1017 unique words from https://tr.tradingview.com/
+2026-03-24 17:15:38 - Found 316 new URLs at https://tr.tradingview.com/
+2026-03-24 17:15:38 - Crawling https://tr.tradingview.com/chart/ at depth 1
+2026-03-24 17:15:39 - Stored 10 unique words from https://tr.tradingview.com/chart/
+2026-03-24 17:15:39 - Found 0 new URLs at https://tr.tradingview.com/chart/
+2026-03-24 17:15:39 - Crawling https://tr.tradingview.com/ideas/ at depth 1
+2026-03-24 17:15:41 - Stored 697 unique words from https://tr.tradingview.com/ideas/
+2026-03-24 17:15:41 - Found 177 new URLs at https://tr.tradingview.com/ideas/
+2026-03-24 17:15:41 - Crawling https://tr.tradingview.com/markets/ at depth 1
+2026-03-24 17:15:42 - Stored 662 unique words from https://tr.tradingview.com/markets/
+2026-03-24 17:15:42 - Found 385 new URLs at https://tr.tradingview.com/markets/
+2026-03-24 17:15:42 - Crawling https://tr.tradingview.com/brokers/ at depth 1
+2026-03-24 17:15:44 - Stored 132 unique words from https://tr.tradingview.com/brokers/
+2026-03-24 17:15:44 - Found 90 new URLs at https://tr.tradingview.com/brokers/
+2026-03-24 17:15:44 - Crawling https://tr.tradingview.com/support/ at depth 1
+2026-03-24 17:15:45 - Stored 110 unique words from https://tr.tradingview.com/support/
+2026-03-24 17:15:45 - Found 81 new URLs at https://tr.tradingview.com/support/
+2026-03-24 17:15:45 - Crawling https://tr.tradingview.com/pricing/?source=header_go_pro_button&feature=start_free_trial at depth 1
+2026-03-24 17:15:46 - Stored 436 unique words from https://tr.tradingview.com/pricing/?source=header_go_pro_button&feature=start_free_trial
+2026-03-24 17:15:46 - Found 101 new URLs at https://tr.tradingview.com/pricing/?source=header_go_pro_button&feature=start_free_trial
+2026-03-24 17:15:46 - Crawling https://tr.tradingview.com/pricing/?source=promo_go_pro_button at depth 1
+2026-03-24 17:15:48 - Stored 436 unique words from https://tr.tradingview.com/pricing/?source=promo_go_pro_button
+2026-03-24 17:15:48 - Found 101 new URLs at https://tr.tradingview.com/pricing/?source=promo_go_pro_button
+2026-03-24 17:15:48 - Crawling https://tr.tradingview.com/space-mission/ at depth 1
+2026-03-24 17:15:49 - Stored 207 unique words from https://tr.tradingview.com/space-mission/
+2026-03-24 17:15:49 - Found 75 new URLs at https://tr.tradingview.com/space-mission/
+2026-03-24 17:15:49 - Crawling https://tr.tradingview.com/features/ at depth 1
+2026-03-24 17:15:50 - Stored 633 unique words from https://tr.tradingview.com/features/
+2026-03-24 17:15:50 - Found 97 new URLs at https://tr.tradingview.com/features/
+2026-03-24 17:15:50 - Crawling https://tr.tradingview.com/symbols/BIST-XU100/ at depth 1
+2026-03-24 17:15:51 - Stored 338 unique words from https://tr.tradingview.com/symbols/BIST-XU100/
+2026-03-24 17:15:51 - Found 122 new URLs at https://tr.tradingview.com/symbols/BIST-XU100/
+2026-03-24 17:15:51 - Crawling https://tr.tradingview.com/symbols/BIST-XU050/ at depth 1
+2026-03-24 17:15:52 - Stored 264 unique words from https://tr.tradingview.com/symbols/BIST-XU050/
+2026-03-24 17:15:52 - Found 113 new URLs at https://tr.tradingview.com/symbols/BIST-XU050/
+2026-03-24 17:15:52 - Crawling https://tr.tradingview.com/symbols/SPX/?exchange=SP at depth 1
+2026-03-24 17:15:53 - Stored 387 unique words from https://tr.tradingview.com/symbols/SPX/?exchange=SP
+2026-03-24 17:15:53 - Found 126 new URLs at https://tr.tradingview.com/symbols/SPX/?exchange=SP
+2026-03-24 17:15:53 - Crawling https://tr.tradingview.com/symbols/NASDAQ-NDX/ at depth 1
+2026-03-24 17:15:54 - Stored 283 unique words from https://tr.tradingview.com/symbols/NASDAQ-NDX/
+2026-03-24 17:15:54 - Found 123 new URLs at https://tr.tradingview.com/symbols/NASDAQ-NDX/
+2026-03-24 17:15:54 - Crawling https://tr.tradingview.com/symbols/TVC-NI225/ at depth 1
+2026-03-24 17:15:56 - Stored 372 unique words from https://tr.tradingview.com/symbols/TVC-NI225/
+2026-03-24 17:15:56 - Found 123 new URLs at https://tr.tradingview.com/symbols/TVC-NI225/
+2026-03-24 17:15:56 - Crawling https://tr.tradingview.com/symbols/SSE-000001/ at depth 1
+2026-03-24 17:15:57 - Stored 236 unique words from https://tr.tradingview.com/symbols/SSE-000001/
+2026-03-24 17:15:57 - Found 107 new URLs at https://tr.tradingview.com/symbols/SSE-000001/
+2026-03-24 17:15:57 - Crawling https://tr.tradingview.com/symbols/FTSE-UKX/ at depth 1
+2026-03-24 17:15:57 - Stored 365 unique words from https://tr.tradingview.com/symbols/FTSE-UKX/
+2026-03-24 17:15:57 - Found 128 new URLs at https://tr.tradingview.com/symbols/FTSE-UKX/
+2026-03-24 17:15:58 - Crawling https://tr.tradingview.com/markets/indices/quotes-major/ at depth 1
+2026-03-24 17:15:59 - Stored 189 unique words from https://tr.tradingview.com/markets/indices/quotes-major/
+2026-03-24 17:15:59 - Found 106 new URLs at https://tr.tradingview.com/markets/indices/quotes-major/
+2026-03-24 17:15:59 - Crawling https://tr.tradingview.com/symbols/TOTAL/?exchange=CRYPTOCAP at depth 1
+2026-03-24 17:16:00 - Stored 290 unique words from https://tr.tradingview.com/symbols/TOTAL/?exchange=CRYPTOCAP
+2026-03-24 17:16:00 - Found 101 new URLs at https://tr.tradingview.com/symbols/TOTAL/?exchange=CRYPTOCAP
+2026-03-24 17:16:00 - Crawling https://tr.tradingview.com/markets/cryptocurrencies/dominance at depth 1
+2026-03-24 17:16:01 - Stored 115 unique words from https://tr.tradingview.com/markets/cryptocurrencies/dominance
+2026-03-24 17:16:01 - Found 78 new URLs at https://tr.tradingview.com/markets/cryptocurrencies/dominance
+2026-03-24 17:16:01 - Crawling https://tr.tradingview.com/symbols/BTCUSD/?exchange=BITSTAMP at depth 1
+2026-03-24 17:16:03 - Stored 409 unique words from https://tr.tradingview.com/symbols/BTCUSD/?exchange=BITSTAMP
+2026-03-24 17:16:03 - Found 142 new URLs at https://tr.tradingview.com/symbols/BTCUSD/?exchange=BITSTAMP
+2026-03-24 17:16:03 - Crawling https://tr.tradingview.com/symbols/ETHUSD/?exchange=BITSTAMP at depth 1
+2026-03-24 17:16:04 - Stored 440 unique words from https://tr.tradingview.com/symbols/ETHUSD/?exchange=BITSTAMP
+2026-03-24 17:16:04 - Found 142 new URLs at https://tr.tradingview.com/symbols/ETHUSD/?exchange=BITSTAMP
+2026-03-24 17:16:04 - Crawling https://tr.tradingview.com/markets/cryptocurrencies/prices-all/ at depth 1
+2026-03-24 17:16:05 - Stored 376 unique words from https://tr.tradingview.com/markets/cryptocurrencies/prices-all/
+2026-03-24 17:16:05 - Found 193 new URLs at https://tr.tradingview.com/markets/cryptocurrencies/prices-all/
+2026-03-24 17:16:05 - Crawling https://tr.tradingview.com/symbols/USDTRY/?exchange=FX_IDC at depth 1
+2026-03-24 17:16:06 - Stored 324 unique words from https://tr.tradingview.com/symbols/USDTRY/?exchange=FX_IDC
+2026-03-24 17:16:06 - Found 113 new URLs at https://tr.tradingview.com/symbols/USDTRY/?exchange=FX_IDC
+2026-03-24 17:16:06 - Crawling https://tr.tradingview.com/symbols/NYMEX-CL1!/ at depth 1
+2026-03-24 17:16:07 - Stored 311 unique words from https://tr.tradingview.com/symbols/NYMEX-CL1!/
+2026-03-24 17:16:07 - Found 123 new URLs at https://tr.tradingview.com/symbols/NYMEX-CL1!/
+2026-03-24 17:16:07 - Crawling https://tr.tradingview.com/symbols/NYMEX-NG1!/ at depth 1
+2026-03-24 17:16:08 - Stored 303 unique words from https://tr.tradingview.com/symbols/NYMEX-NG1!/
+2026-03-24 17:16:08 - Found 117 new URLs at https://tr.tradingview.com/symbols/NYMEX-NG1!/
+2026-03-24 17:16:08 - Crawling https://tr.tradingview.com/symbols/COMEX-GC1!/ at depth 1
+2026-03-24 17:16:09 - Stored 302 unique words from https://tr.tradingview.com/symbols/COMEX-GC1!/
+2026-03-24 17:16:09 - Found 122 new URLs at https://tr.tradingview.com/symbols/COMEX-GC1!/
+2026-03-24 17:16:09 - Crawling https://tr.tradingview.com/symbols/COMEX-HG1!/ at depth 1
+2026-03-24 17:16:11 - Stored 307 unique words from https://tr.tradingview.com/symbols/COMEX-HG1!/
+2026-03-24 17:16:11 - Found 122 new URLs at https://tr.tradingview.com/symbols/COMEX-HG1!/
+2026-03-24 17:16:11 - Crawling https://tr.tradingview.com/markets/futures/quotes-all/ at depth 1
+2026-03-24 17:16:12 - Stored 289 unique words from https://tr.tradingview.com/markets/futures/quotes-all/
+2026-03-24 17:16:12 - Found 179 new URLs at https://tr.tradingview.com/markets/futures/quotes-all/
+2026-03-24 17:16:12 - Crawling https://tr.tradingview.com/symbols/OTCB-TRT050935T13/ at depth 1
+2026-03-24 17:16:12 - Stored 139 unique words from https://tr.tradingview.com/symbols/OTCB-TRT050935T13/
+2026-03-24 17:16:13 - Found 89 new URLs at https://tr.tradingview.com/symbols/OTCB-TRT050935T13/
+2026-03-24 17:16:13 - Crawling https://tr.tradingview.com/symbols/ECONOMICS-TRIRYY/ at depth 1
+2026-03-24 17:16:13 - Stored 203 unique words from https://tr.tradingview.com/symbols/ECONOMICS-TRIRYY/
+2026-03-24 17:16:13 - Found 108 new URLs at https://tr.tradingview.com/symbols/ECONOMICS-TRIRYY/
+2026-03-24 17:16:14 - Crawling https://tr.tradingview.com/symbols/ECONOMICS-TRINTR/ at depth 1
+2026-03-24 17:16:15 - Stored 213 unique words from https://tr.tradingview.com/symbols/ECONOMICS-TRINTR/
+2026-03-24 17:16:15 - Found 103 new URLs at https://tr.tradingview.com/symbols/ECONOMICS-TRINTR/
+2026-03-24 17:16:15 - Crawling https://tr.tradingview.com/markets/world-economy/countries/turkey/ at depth 1
+2026-03-24 17:16:16 - Stored 108 unique words from https://tr.tradingview.com/markets/world-economy/countries/turkey/
+2026-03-24 17:16:16 - Found 92 new URLs at https://tr.tradingview.com/markets/world-economy/countries/turkey/
+2026-03-24 17:16:16 - Crawling https://tr.tradingview.com/chart/TUPRS/oUYQ5wT6/ at depth 1
+2026-03-24 17:16:17 - Stored 151 unique words from https://tr.tradingview.com/chart/TUPRS/oUYQ5wT6/
+2026-03-24 17:16:17 - Found 83 new URLs at https://tr.tradingview.com/chart/TUPRS/oUYQ5wT6/
+2026-03-24 17:16:17 - Crawling https://tr.tradingview.com/ideas/editors-picks/ at depth 1
+2026-03-24 17:16:18 - Stored 717 unique words from https://tr.tradingview.com/ideas/editors-picks/
+2026-03-24 17:16:18 - Found 171 new URLs at https://tr.tradingview.com/ideas/editors-picks/
+2026-03-24 17:16:18 - Crawling https://tr.tradingview.com/symbols/BIST-TUPRS/ at depth 1
+2026-03-24 17:16:19 - Stored 468 unique words from https://tr.tradingview.com/symbols/BIST-TUPRS/
+2026-03-24 17:16:19 - Found 143 new URLs at https://tr.tradingview.com/symbols/BIST-TUPRS/
+2026-03-24 17:16:19 - Crawling https://tr.tradingview.com/u/Deli_Balta/ at depth 1
+2026-03-24 17:16:20 - Stored 106 unique words from https://tr.tradingview.com/u/Deli_Balta/
+2026-03-24 17:16:20 - Found 73 new URLs at https://tr.tradingview.com/u/Deli_Balta/
+2026-03-24 17:16:20 - Crawling https://tr.tradingview.com/chart/KCHOL/jFKEw0p7/ at depth 1
+2026-03-24 17:16:21 - Stored 136 unique words from https://tr.tradingview.com/chart/KCHOL/jFKEw0p7/
+2026-03-24 17:16:21 - Found 79 new URLs at https://tr.tradingview.com/chart/KCHOL/jFKEw0p7/
+2026-03-24 17:16:21 - Crawling https://tr.tradingview.com/symbols/BIST-KCHOL/ at depth 1
+2026-03-24 17:16:22 - Stored 468 unique words from https://tr.tradingview.com/symbols/BIST-KCHOL/
+2026-03-24 17:16:22 - Found 150 new URLs at https://tr.tradingview.com/symbols/BIST-KCHOL/
+2026-03-24 17:16:22 - Crawling https://tr.tradingview.com/u/Mert_Vural/ at depth 1
+2026-03-24 17:16:23 - Stored 107 unique words from https://tr.tradingview.com/u/Mert_Vural/
+2026-03-24 17:16:23 - Found 74 new URLs at https://tr.tradingview.com/u/Mert_Vural/
+2026-03-24 17:16:23 - Crawling https://tr.tradingview.com/chart/XAUUSD/FeLAg6Tj/ at depth 1
+2026-03-24 17:16:24 - Stored 220 unique words from https://tr.tradingview.com/chart/XAUUSD/FeLAg6Tj/
+2026-03-24 17:16:24 - Found 85 new URLs at https://tr.tradingview.com/chart/XAUUSD/FeLAg6Tj/
+2026-03-24 17:16:24 - Crawling https://tr.tradingview.com/symbols/XAUUSD/ at depth 1
+2026-03-24 17:16:25 - Stored 280 unique words from https://tr.tradingview.com/symbols/XAUUSD/
+2026-03-24 17:16:25 - Found 108 new URLs at https://tr.tradingview.com/symbols/XAUUSD/
+2026-03-24 17:16:25 - Crawling https://tr.tradingview.com/u/Chum_trades/ at depth 1
+2026-03-24 17:16:27 - Stored 131 unique words from https://tr.tradingview.com/u/Chum_trades/
+2026-03-24 17:16:27 - Found 73 new URLs at https://tr.tradingview.com/u/Chum_trades/
+2026-03-24 17:16:27 - Crawling https://tr.tradingview.com/chart/EURUSD/kfeL3E5i/ at depth 1
+2026-03-24 17:16:27 - Stored 146 unique words from https://tr.tradingview.com/chart/EURUSD/kfeL3E5i/
+2026-03-24 17:16:27 - Found 78 new URLs at https://tr.tradingview.com/chart/EURUSD/kfeL3E5i/
+2026-03-24 17:16:28 - Crawling https://tr.tradingview.com/symbols/EURUSD/ at depth 1
+2026-03-24 17:16:28 - Stored 322 unique words from https://tr.tradingview.com/symbols/EURUSD/
+2026-03-24 17:16:28 - Found 112 new URLs at https://tr.tradingview.com/symbols/EURUSD/
+2026-03-24 17:16:29 - Crawling https://tr.tradingview.com/u/Won-Win/ at depth 1
+2026-03-24 17:16:30 - Stored 108 unique words from https://tr.tradingview.com/u/Won-Win/
+2026-03-24 17:16:30 - Found 73 new URLs at https://tr.tradingview.com/u/Won-Win/
+2026-03-24 17:16:30 - Crawling https://tr.tradingview.com/chart/XAUUSD/zptoYFW5/ at depth 1
+2026-03-24 17:16:31 - Stored 162 unique words from https://tr.tradingview.com/chart/XAUUSD/zptoYFW5/
+2026-03-24 17:16:31 - Found 85 new URLs at https://tr.tradingview.com/chart/XAUUSD/zptoYFW5/
+2026-03-24 17:16:31 - Crawling https://tr.tradingview.com/u/fx_martin9/ at depth 1
+2026-03-24 17:16:32 - Stored 127 unique words from https://tr.tradingview.com/u/fx_martin9/
+2026-03-24 17:16:32 - Found 74 new URLs at https://tr.tradingview.com/u/fx_martin9/
+2026-03-24 17:16:32 - Crawling https://tr.tradingview.com/chart/XAUUSD/XcNOzi6u/ at depth 1
+2026-03-24 17:16:33 - Stored 131 unique words from https://tr.tradingview.com/chart/XAUUSD/XcNOzi6u/
+2026-03-24 17:16:33 - Found 77 new URLs at https://tr.tradingview.com/chart/XAUUSD/XcNOzi6u/
+2026-03-24 17:16:33 - Crawling https://tr.tradingview.com/u/OSMANLIFX/ at depth 1
+2026-03-24 17:16:35 - Stored 476 unique words from https://tr.tradingview.com/u/OSMANLIFX/
+2026-03-24 17:16:35 - Found 112 new URLs at https://tr.tradingview.com/u/OSMANLIFX/
+2026-03-24 17:16:35 - Crawling https://tr.tradingview.com/chart/XAUUSD/YGQ5Kro4/ at depth 1
+2026-03-24 17:16:36 - Stored 155 unique words from https://tr.tradingview.com/chart/XAUUSD/YGQ5Kro4/
+2026-03-24 17:16:36 - Found 79 new URLs at https://tr.tradingview.com/chart/XAUUSD/YGQ5Kro4/
+2026-03-24 17:16:36 - Crawling https://tr.tradingview.com/u/sungurmehmet/ at depth 1
+2026-03-24 17:16:37 - Stored 107 unique words from https://tr.tradingview.com/u/sungurmehmet/
+2026-03-24 17:16:37 - Found 74 new URLs at https://tr.tradingview.com/u/sungurmehmet/
+2026-03-24 17:16:37 - Crawling https://tr.tradingview.com/chart/SILVER/whQL7RnP/ at depth 1
+2026-03-24 17:16:39 - Stored 159 unique words from https://tr.tradingview.com/chart/SILVER/whQL7RnP/
+2026-03-24 17:16:39 - Found 79 new URLs at https://tr.tradingview.com/chart/SILVER/whQL7RnP/
+2026-03-24 17:16:39 - Crawling https://tr.tradingview.com/symbols/SILVER/ at depth 1
+2026-03-24 17:16:39 - Stored 269 unique words from https://tr.tradingview.com/symbols/SILVER/
+2026-03-24 17:16:39 - Found 108 new URLs at https://tr.tradingview.com/symbols/SILVER/
+2026-03-24 17:16:40 - Crawling https://tr.tradingview.com/u/Kaplan_Bey_/ at depth 1
+2026-03-24 17:16:41 - Stored 107 unique words from https://tr.tradingview.com/u/Kaplan_Bey_/
+2026-03-24 17:16:41 - Found 74 new URLs at https://tr.tradingview.com/u/Kaplan_Bey_/
+2026-03-24 17:16:41 - Crawling https://tr.tradingview.com/chart/BTCUSDT/qtEIhPCC/ at depth 1
+2026-03-24 17:16:42 - Stored 140 unique words from https://tr.tradingview.com/chart/BTCUSDT/qtEIhPCC/
+2026-03-24 17:16:42 - Found 77 new URLs at https://tr.tradingview.com/chart/BTCUSDT/qtEIhPCC/
+2026-03-24 17:16:42 - Crawling https://tr.tradingview.com/symbols/BTCUSDT/ at depth 1
+2026-03-24 17:16:43 - Stored 385 unique words from https://tr.tradingview.com/symbols/BTCUSDT/
+2026-03-24 17:16:43 - Found 113 new URLs at https://tr.tradingview.com/symbols/BTCUSDT/
+2026-03-24 17:16:43 - Crawling https://tr.tradingview.com/u/EyeDoctor/ at depth 1
+2026-03-24 17:16:43 - Stored 122 unique words from https://tr.tradingview.com/u/EyeDoctor/
+2026-03-24 17:16:43 - Found 73 new URLs at https://tr.tradingview.com/u/EyeDoctor/
+2026-03-24 17:16:44 - Crawling https://tr.tradingview.com/chart/GOLD/p2w9xO8B/ at depth 1
+2026-03-24 17:16:45 - Stored 132 unique words from https://tr.tradingview.com/chart/GOLD/p2w9xO8B/
+2026-03-24 17:16:45 - Found 76 new URLs at https://tr.tradingview.com/chart/GOLD/p2w9xO8B/
+2026-03-24 17:16:45 - Crawling https://tr.tradingview.com/symbols/GOLD/ at depth 1
+2026-03-24 17:16:46 - Stored 283 unique words from https://tr.tradingview.com/symbols/GOLD/
+2026-03-24 17:16:46 - Found 103 new URLs at https://tr.tradingview.com/symbols/GOLD/
+2026-03-24 17:16:46 - Crawling https://tr.tradingview.com/u/nonameeeeeee/ at depth 1
+2026-03-24 17:16:47 - Stored 103 unique words from https://tr.tradingview.com/u/nonameeeeeee/
+2026-03-24 17:16:47 - Found 72 new URLs at https://tr.tradingview.com/u/nonameeeeeee/
+2026-03-24 17:16:48 - Crawling https://tr.tradingview.com/scripts/ at depth 1
+2026-03-24 17:16:48 - Stored 2587 unique words from https://tr.tradingview.com/scripts/
+2026-03-24 17:16:48 - Found 158 new URLs at https://tr.tradingview.com/scripts/
+2026-03-24 17:16:49 - Crawling https://tr.tradingview.com/script/we9AMcvE-TASC-2026-04-A-Synthetic-Oscillator/ at depth 1
+2026-03-24 17:16:50 - Stored 379 unique words from https://tr.tradingview.com/script/we9AMcvE-TASC-2026-04-A-Synthetic-Oscillator/
+2026-03-24 17:16:50 - Found 84 new URLs at https://tr.tradingview.com/script/we9AMcvE-TASC-2026-04-A-Synthetic-Oscillator/
+2026-03-24 17:16:50 - Crawling https://tr.tradingview.com/scripts/editors-picks/ at depth 1
+2026-03-24 17:16:52 - Stored 3365 unique words from https://tr.tradingview.com/scripts/editors-picks/
+2026-03-24 17:16:52 - Found 138 new URLs at https://tr.tradingview.com/scripts/editors-picks/
+2026-03-24 17:16:52 - Crawling https://tr.tradingview.com/u/PineCodersTASC/ at depth 1
+2026-03-24 17:16:53 - Stored 113 unique words from https://tr.tradingview.com/u/PineCodersTASC/
+2026-03-24 17:16:53 - Found 74 new URLs at https://tr.tradingview.com/u/PineCodersTASC/
+2026-03-24 17:16:53 - Crawling https://tr.tradingview.com/script/9MpC4ifP-Volume-Spread-Analysis-IQ-TradingIQ/ at depth 1
+2026-03-24 17:16:53 - Stored 593 unique words from https://tr.tradingview.com/script/9MpC4ifP-Volume-Spread-Analysis-IQ-TradingIQ/
+2026-03-24 17:16:53 - Found 94 new URLs at https://tr.tradingview.com/script/9MpC4ifP-Volume-Spread-Analysis-IQ-TradingIQ/
+2026-03-24 17:16:54 - Crawling https://tr.tradingview.com/u/Trading-IQ/ at depth 1
+2026-03-24 17:16:55 - Stored 144 unique words from https://tr.tradingview.com/u/Trading-IQ/
+2026-03-24 17:16:55 - Found 75 new URLs at https://tr.tradingview.com/u/Trading-IQ/
+2026-03-24 17:16:55 - Crawling https://tr.tradingview.com/script/34R4Mh5W-Market-Microstructure-Analytics/ at depth 1
+2026-03-24 17:16:56 - Stored 1212 unique words from https://tr.tradingview.com/script/34R4Mh5W-Market-Microstructure-Analytics/
+2026-03-24 17:16:56 - Found 78 new URLs at https://tr.tradingview.com/script/34R4Mh5W-Market-Microstructure-Analytics/
+2026-03-24 17:16:56 - Crawling https://tr.tradingview.com/u/EdgeTools/ at depth 1
+2026-03-24 17:16:57 - Stored 165 unique words from https://tr.tradingview.com/u/EdgeTools/
+2026-03-24 17:16:57 - Found 75 new URLs at https://tr.tradingview.com/u/EdgeTools/
+2026-03-24 17:16:57 - Crawling https://tr.tradingview.com/script/axtmVrUD-Fair-Value-Gap-Profile-Rolling-POC-BigBeluga/ at depth 1
+2026-03-24 17:16:58 - Stored 375 unique words from https://tr.tradingview.com/script/axtmVrUD-Fair-Value-Gap-Profile-Rolling-POC-BigBeluga/
+2026-03-24 17:16:58 - Found 102 new URLs at https://tr.tradingview.com/script/axtmVrUD-Fair-Value-Gap-Profile-Rolling-POC-BigBeluga/
+2026-03-24 17:16:58 - Crawling https://tr.tradingview.com/u/BigBeluga/ at depth 1
+2026-03-24 17:16:59 - Stored 139 unique words from https://tr.tradingview.com/u/BigBeluga/
+2026-03-24 17:16:59 - Found 78 new URLs at https://tr.tradingview.com/u/BigBeluga/
+2026-03-24 17:16:59 - Crawling https://tr.tradingview.com/script/w5tYwibf-PineScript-integration-with-Notepad-UDL/ at depth 1
+2026-03-24 17:17:00 - Stored 279 unique words from https://tr.tradingview.com/script/w5tYwibf-PineScript-integration-with-Notepad-UDL/
+2026-03-24 17:17:00 - Found 78 new URLs at https://tr.tradingview.com/script/w5tYwibf-PineScript-integration-with-Notepad-UDL/
+2026-03-24 17:17:00 - Crawling https://tr.tradingview.com/u/XPEHOPE3/ at depth 1
+2026-03-24 17:17:01 - Stored 106 unique words from https://tr.tradingview.com/u/XPEHOPE3/
+2026-03-24 17:17:01 - Found 72 new URLs at https://tr.tradingview.com/u/XPEHOPE3/
+2026-03-24 17:17:01 - Crawling https://tr.tradingview.com/script/PwVoxMSo-Machine-Learning-Pivot-Points-KNN-SS/ at depth 1
+2026-03-24 17:17:02 - Stored 465 unique words from https://tr.tradingview.com/script/PwVoxMSo-Machine-Learning-Pivot-Points-KNN-SS/
+2026-03-24 17:17:02 - Found 80 new URLs at https://tr.tradingview.com/script/PwVoxMSo-Machine-Learning-Pivot-Points-KNN-SS/
+2026-03-24 17:17:02 - Crawling https://tr.tradingview.com/u/Steversteves/ at depth 1
+2026-03-24 17:17:04 - Stored 114 unique words from https://tr.tradingview.com/u/Steversteves/
+2026-03-24 17:17:04 - Found 75 new URLs at https://tr.tradingview.com/u/Steversteves/
+2026-03-24 17:17:04 - Crawling https://tr.tradingview.com/script/shy8kACw-Market-Structure-Volume-Profiles-Kioseff-Trading/ at depth 1
+2026-03-24 17:17:05 - Stored 427 unique words from https://tr.tradingview.com/script/shy8kACw-Market-Structure-Volume-Profiles-Kioseff-Trading/
+2026-03-24 17:17:05 - Found 94 new URLs at https://tr.tradingview.com/script/shy8kACw-Market-Structure-Volume-Profiles-Kioseff-Trading/
+2026-03-24 17:17:05 - Crawling https://tr.tradingview.com/u/KioseffTrading/ at depth 1
+2026-03-24 17:17:06 - Stored 140 unique words from https://tr.tradingview.com/u/KioseffTrading/
+2026-03-24 17:17:06 - Found 74 new URLs at https://tr.tradingview.com/u/KioseffTrading/
+2026-03-24 17:17:06 - Crawling https://tr.tradingview.com/script/G30eUYdH-Liquidity-Thermal-Map-BigBeluga/ at depth 1
+2026-03-24 17:17:07 - Stored 418 unique words from https://tr.tradingview.com/script/G30eUYdH-Liquidity-Thermal-Map-BigBeluga/
+2026-03-24 17:17:07 - Found 105 new URLs at https://tr.tradingview.com/script/G30eUYdH-Liquidity-Thermal-Map-BigBeluga/
+2026-03-24 17:17:07 - Crawling https://tr.tradingview.com/script/DRX2SbYV-VIX-Curve-Pro-Real-Time-Term-Structure-with-Statistics/ at depth 1
+2026-03-24 17:17:08 - Stored 302 unique words from https://tr.tradingview.com/script/DRX2SbYV-VIX-Curve-Pro-Real-Time-Term-Structure-with-Statistics/
+2026-03-24 17:17:08 - Found 92 new URLs at https://tr.tradingview.com/script/DRX2SbYV-VIX-Curve-Pro-Real-Time-Term-Structure-with-Statistics/
+2026-03-24 17:17:09 - Crawling https://tr.tradingview.com/u/HenriqueCentieiro/ at depth 1
+2026-03-24 17:17:09 - Stored 117 unique words from https://tr.tradingview.com/u/HenriqueCentieiro/
+2026-03-24 17:17:09 - Found 75 new URLs at https://tr.tradingview.com/u/HenriqueCentieiro/
+2026-03-24 17:17:10 - Crawling https://tr.tradingview.com/script/CJX3k6l2-Stop-Loss-Cascades-Breakouts-Kioseff-Trading/ at depth 1
+2026-03-24 17:17:10 - Stored 1030 unique words from https://tr.tradingview.com/script/CJX3k6l2-Stop-Loss-Cascades-Breakouts-Kioseff-Trading/
+2026-03-24 17:17:10 - Found 99 new URLs at https://tr.tradingview.com/script/CJX3k6l2-Stop-Loss-Cascades-Breakouts-Kioseff-Trading/
+2026-03-24 17:17:11 - Crawling https://tr.tradingview.com/markets/stocks-turkey/ at depth 1
+2026-03-24 17:17:12 - Stored 340 unique words from https://tr.tradingview.com/markets/stocks-turkey/
+2026-03-24 17:17:12 - Found 162 new URLs at https://tr.tradingview.com/markets/stocks-turkey/
+2026-03-24 17:17:12 - Crawling https://tr.tradingview.com/symbols/BIST-A1YEN/ at depth 1
+2026-03-24 17:17:13 - Stored 358 unique words from https://tr.tradingview.com/symbols/BIST-A1YEN/
+2026-03-24 17:17:13 - Found 133 new URLs at https://tr.tradingview.com/symbols/BIST-A1YEN/
+2026-03-24 17:17:13 - Crawling https://tr.tradingview.com/symbols/BIST-MEYSU/ at depth 1
+2026-03-24 17:17:14 - Stored 298 unique words from https://tr.tradingview.com/symbols/BIST-MEYSU/
+2026-03-24 17:17:14 - Found 122 new URLs at https://tr.tradingview.com/symbols/BIST-MEYSU/
+2026-03-24 17:17:14 - Crawling https://tr.tradingview.com/symbols/BIST-FONET/ at depth 1
+2026-03-24 17:17:15 - Stored 382 unique words from https://tr.tradingview.com/symbols/BIST-FONET/
+2026-03-24 17:17:15 - Found 132 new URLs at https://tr.tradingview.com/symbols/BIST-FONET/
+2026-03-24 17:17:15 - Crawling https://tr.tradingview.com/symbols/BIST-PATEK/ at depth 1
+2026-03-24 17:17:17 - Stored 360 unique words from https://tr.tradingview.com/symbols/BIST-PATEK/
+2026-03-24 17:17:17 - Found 131 new URLs at https://tr.tradingview.com/symbols/BIST-PATEK/
+2026-03-24 17:17:17 - Crawling https://tr.tradingview.com/symbols/BIST-GOLTS/ at depth 1
+2026-03-24 17:17:18 - Stored 341 unique words from https://tr.tradingview.com/symbols/BIST-GOLTS/
+2026-03-24 17:17:18 - Found 132 new URLs at https://tr.tradingview.com/symbols/BIST-GOLTS/
+2026-03-24 17:17:18 - Crawling https://tr.tradingview.com/symbols/BIST-TKFEN/ at depth 1
+2026-03-24 17:17:19 - Stored 413 unique words from https://tr.tradingview.com/symbols/BIST-TKFEN/
+2026-03-24 17:17:19 - Found 142 new URLs at https://tr.tradingview.com/symbols/BIST-TKFEN/
+2026-03-24 17:17:19 - Crawling https://tr.tradingview.com/symbols/BIST-MOGAN/ at depth 1
+2026-03-24 17:17:21 - Stored 387 unique words from https://tr.tradingview.com/symbols/BIST-MOGAN/
+2026-03-24 17:17:21 - Found 134 new URLs at https://tr.tradingview.com/symbols/BIST-MOGAN/
+2026-03-24 17:17:21 - Crawling https://tr.tradingview.com/symbols/BIST-MEKAG/ at depth 1
+2026-03-24 17:17:22 - Stored 323 unique words from https://tr.tradingview.com/symbols/BIST-MEKAG/
+2026-03-24 17:17:22 - Found 129 new URLs at https://tr.tradingview.com/symbols/BIST-MEKAG/
+2026-03-24 17:17:22 - Crawling https://tr.tradingview.com/symbols/BIST-NETCD/ at depth 1
+2026-03-24 17:17:23 - Stored 215 unique words from https://tr.tradingview.com/symbols/BIST-NETCD/
+2026-03-24 17:17:23 - Found 111 new URLs at https://tr.tradingview.com/symbols/BIST-NETCD/
+2026-03-24 17:17:23 - Crawling https://tr.tradingview.com/symbols/BIST-OYAKC/ at depth 1
+2026-03-24 17:17:24 - Stored 445 unique words from https://tr.tradingview.com/symbols/BIST-OYAKC/
+2026-03-24 17:17:24 - Found 145 new URLs at https://tr.tradingview.com/symbols/BIST-OYAKC/
+2026-03-24 17:17:24 - Crawling https://tr.tradingview.com/markets/stocks-turkey/ideas/ at depth 1
+2026-03-24 17:17:25 - Stored 503 unique words from https://tr.tradingview.com/markets/stocks-turkey/ideas/
+2026-03-24 17:17:25 - Found 162 new URLs at https://tr.tradingview.com/markets/stocks-turkey/ideas/
+2026-03-24 17:17:25 - Crawling https://tr.tradingview.com/chart/EPLAS/ipfzgA7x/ at depth 1
+2026-03-24 17:17:26 - Stored 145 unique words from https://tr.tradingview.com/chart/EPLAS/ipfzgA7x/
+2026-03-24 17:17:26 - Found 82 new URLs at https://tr.tradingview.com/chart/EPLAS/ipfzgA7x/
+2026-03-24 17:17:26 - Crawling https://tr.tradingview.com/symbols/BIST-EPLAS/ at depth 1
+2026-03-24 17:17:27 - Stored 381 unique words from https://tr.tradingview.com/symbols/BIST-EPLAS/
+2026-03-24 17:17:27 - Found 130 new URLs at https://tr.tradingview.com/symbols/BIST-EPLAS/
+2026-03-24 17:17:27 - Crawling https://tr.tradingview.com/u/Developer_07/ at depth 1
+2026-03-24 17:17:29 - Stored 105 unique words from https://tr.tradingview.com/u/Developer_07/
+2026-03-24 17:17:29 - Found 74 new URLs at https://tr.tradingview.com/u/Developer_07/
+2026-03-24 17:17:29 - Crawling https://tr.tradingview.com/chart/OSMEN/7p2aQYvb/ at depth 1
+2026-03-24 17:17:30 - Stored 187 unique words from https://tr.tradingview.com/chart/OSMEN/7p2aQYvb/
+2026-03-24 17:17:30 - Found 93 new URLs at https://tr.tradingview.com/chart/OSMEN/7p2aQYvb/
+2026-03-24 17:17:30 - Crawling https://tr.tradingview.com/symbols/BIST-OSMEN/ at depth 1
+2026-03-24 17:17:31 - Stored 343 unique words from https://tr.tradingview.com/symbols/BIST-OSMEN/
+2026-03-24 17:17:31 - Found 127 new URLs at https://tr.tradingview.com/symbols/BIST-OSMEN/
+2026-03-24 17:17:31 - Crawling https://tr.tradingview.com/u/SinerjiPortfoy/ at depth 1
+2026-03-24 17:17:33 - Stored 112 unique words from https://tr.tradingview.com/u/SinerjiPortfoy/
+2026-03-24 17:17:33 - Found 76 new URLs at https://tr.tradingview.com/u/SinerjiPortfoy/
+2026-03-24 17:17:33 - Crawling https://tr.tradingview.com/chart/SISE/1b6EdTSn/ at depth 1
+2026-03-24 17:17:34 - Stored 162 unique words from https://tr.tradingview.com/chart/SISE/1b6EdTSn/
+2026-03-24 17:17:34 - Found 82 new URLs at https://tr.tradingview.com/chart/SISE/1b6EdTSn/
+2026-03-24 17:17:34 - Crawling https://tr.tradingview.com/symbols/BIST-SISE/ at depth 1
+2026-03-24 17:17:36 - Stored 435 unique words from https://tr.tradingview.com/symbols/BIST-SISE/
+2026-03-24 17:17:36 - Found 152 new URLs at https://tr.tradingview.com/symbols/BIST-SISE/
+2026-03-24 17:17:36 - Crawling https://tr.tradingview.com/u/asilturk/ at depth 1
+2026-03-24 17:17:36 - Stored 109 unique words from https://tr.tradingview.com/u/asilturk/
+2026-03-24 17:17:36 - Found 74 new URLs at https://tr.tradingview.com/u/asilturk/
+2026-03-24 17:17:37 - Crawling https://tr.tradingview.com/chart/ASELS/MQSJNXws/ at depth 1
+2026-03-24 17:17:38 - Stored 146 unique words from https://tr.tradingview.com/chart/ASELS/MQSJNXws/
+2026-03-24 17:17:38 - Found 76 new URLs at https://tr.tradingview.com/chart/ASELS/MQSJNXws/
+2026-03-24 17:17:38 - Crawling https://tr.tradingview.com/symbols/BIST-ASELS/ at depth 1
+2026-03-24 17:17:39 - Stored 432 unique words from https://tr.tradingview.com/symbols/BIST-ASELS/
+2026-03-24 17:17:39 - Found 140 new URLs at https://tr.tradingview.com/symbols/BIST-ASELS/
+2026-03-24 17:17:39 - Crawling https://tr.tradingview.com/u/BrkBarbarosoglu/ at depth 1
+2026-03-24 17:17:41 - Stored 108 unique words from https://tr.tradingview.com/u/BrkBarbarosoglu/
+2026-03-24 17:17:41 - Found 73 new URLs at https://tr.tradingview.com/u/BrkBarbarosoglu/
+2026-03-24 17:17:41 - Crawling https://tr.tradingview.com/chart/OBASE/mmffDLJv/ at depth 1
+2026-03-24 17:17:41 - Stored 158 unique words from https://tr.tradingview.com/chart/OBASE/mmffDLJv/
+2026-03-24 17:17:41 - Found 78 new URLs at https://tr.tradingview.com/chart/OBASE/mmffDLJv/
+2026-03-24 17:17:42 - Crawling https://tr.tradingview.com/symbols/BIST-OBASE/ at depth 1
+2026-03-24 17:17:42 - Stored 338 unique words from https://tr.tradingview.com/symbols/BIST-OBASE/
+2026-03-24 17:17:42 - Found 126 new URLs at https://tr.tradingview.com/symbols/BIST-OBASE/
+2026-03-24 17:17:43 - Crawling https://tr.tradingview.com/u/mehmetseker/ at depth 1
+2026-03-24 17:17:44 - Stored 106 unique words from https://tr.tradingview.com/u/mehmetseker/
+2026-03-24 17:17:44 - Found 73 new URLs at https://tr.tradingview.com/u/mehmetseker/
+2026-03-24 17:17:44 - Crawling https://tr.tradingview.com/chart/MOGAN/eDTW3Fjv/ at depth 1
+2026-03-24 17:17:45 - Stored 133 unique words from https://tr.tradingview.com/chart/MOGAN/eDTW3Fjv/
+2026-03-24 17:17:45 - Found 81 new URLs at https://tr.tradingview.com/chart/MOGAN/eDTW3Fjv/
+2026-03-24 17:17:45 - Crawling https://tr.tradingview.com/u/ENG_CAPITAL/ at depth 1
+2026-03-24 17:17:46 - Stored 110 unique words from https://tr.tradingview.com/u/ENG_CAPITAL/
+2026-03-24 17:17:46 - Found 76 new URLs at https://tr.tradingview.com/u/ENG_CAPITAL/
+2026-03-24 17:17:46 - Crawling https://tr.tradingview.com/chart/ALARK/yEghsX7y/ at depth 1
+2026-03-24 17:17:47 - Stored 119 unique words from https://tr.tradingview.com/chart/ALARK/yEghsX7y/
+2026-03-24 17:17:47 - Found 74 new URLs at https://tr.tradingview.com/chart/ALARK/yEghsX7y/
+2026-03-24 17:17:47 - Crawling https://tr.tradingview.com/symbols/BIST-ALARK/ at depth 1
+2026-03-24 17:17:48 - Stored 385 unique words from https://tr.tradingview.com/symbols/BIST-ALARK/
+2026-03-24 17:17:48 - Found 133 new URLs at https://tr.tradingview.com/symbols/BIST-ALARK/
+2026-03-24 17:17:48 - Crawling https://tr.tradingview.com/u/Yusuf564/ at depth 1
+2026-03-24 17:17:49 - Stored 105 unique words from https://tr.tradingview.com/u/Yusuf564/
+2026-03-24 17:17:49 - Found 71 new URLs at https://tr.tradingview.com/u/Yusuf564/
+2026-03-24 17:17:49 - Crawling https://tr.tradingview.com/chart/THYAO/BYlZB9EO/ at depth 1
+2026-03-24 17:17:50 - Stored 129 unique words from https://tr.tradingview.com/chart/THYAO/BYlZB9EO/
+2026-03-24 17:17:50 - Found 78 new URLs at https://tr.tradingview.com/chart/THYAO/BYlZB9EO/
+2026-03-24 17:17:50 - Crawling https://tr.tradingview.com/symbols/BIST-THYAO/ at depth 1
+2026-03-24 17:17:51 - Stored 428 unique words from https://tr.tradingview.com/symbols/BIST-THYAO/
+2026-03-24 17:17:51 - Found 146 new URLs at https://tr.tradingview.com/symbols/BIST-THYAO/
+2026-03-24 17:17:52 - Crawling https://tr.tradingview.com/u/MelihMalcolm/ at depth 1
+2026-03-24 17:17:53 - Stored 117 unique words from https://tr.tradingview.com/u/MelihMalcolm/
+2026-03-24 17:17:53 - Found 73 new URLs at https://tr.tradingview.com/u/MelihMalcolm/
+2026-03-24 17:17:53 - Crawling https://tr.tradingview.com/chart/HRKET/Lln6mWJX/ at depth 1
+2026-03-24 17:17:54 - Stored 202 unique words from https://tr.tradingview.com/chart/HRKET/Lln6mWJX/
+2026-03-24 17:17:54 - Found 77 new URLs at https://tr.tradingview.com/chart/HRKET/Lln6mWJX/
+2026-03-24 17:17:54 - Crawling https://tr.tradingview.com/symbols/BIST-HRKET/ at depth 1
+2026-03-24 17:17:55 - Stored 339 unique words from https://tr.tradingview.com/symbols/BIST-HRKET/
+2026-03-24 17:17:55 - Found 130 new URLs at https://tr.tradingview.com/symbols/BIST-HRKET/
+2026-03-24 17:17:55 - Crawling https://tr.tradingview.com/u/aet61/ at depth 1
+2026-03-24 17:17:57 - Stored 104 unique words from https://tr.tradingview.com/u/aet61/
+2026-03-24 17:17:57 - Found 73 new URLs at https://tr.tradingview.com/u/aet61/
+2026-03-24 17:17:57 - Crawling https://tr.tradingview.com/markets/stocks-turkey/market-movers-active/ at depth 1
+2026-03-24 17:17:57 - Stored 443 unique words from https://tr.tradingview.com/markets/stocks-turkey/market-movers-active/
+2026-03-24 17:17:57 - Found 202 new URLs at https://tr.tradingview.com/markets/stocks-turkey/market-movers-active/
+2026-03-24 17:17:58 - Crawling https://tr.tradingview.com/symbols/BIST-AKBNK/ at depth 1
+2026-03-24 17:17:59 - Stored 450 unique words from https://tr.tradingview.com/symbols/BIST-AKBNK/
+2026-03-24 17:17:59 - Found 147 new URLs at https://tr.tradingview.com/symbols/BIST-AKBNK/
+2026-03-24 17:17:59 - Crawling https://tr.tradingview.com/symbols/BIST-YKBNK/ at depth 1
+2026-03-24 17:18:00 - Stored 411 unique words from https://tr.tradingview.com/symbols/BIST-YKBNK/
+2026-03-24 17:18:00 - Found 146 new URLs at https://tr.tradingview.com/symbols/BIST-YKBNK/
+2026-03-24 17:18:01 - Crawling https://tr.tradingview.com/markets/stocks-turkey/market-movers-most-volatile/ at depth 1
+2026-03-24 17:18:01 - Stored 443 unique words from https://tr.tradingview.com/markets/stocks-turkey/market-movers-most-volatile/
+2026-03-24 17:18:02 - Found 203 new URLs at https://tr.tradingview.com/markets/stocks-turkey/market-movers-most-volatile/
+2026-03-24 17:18:02 - Crawling https://tr.tradingview.com/symbols/BIST-MANAS/ at depth 1
+2026-03-24 17:18:03 - Stored 369 unique words from https://tr.tradingview.com/symbols/BIST-MANAS/
+2026-03-24 17:18:03 - Found 129 new URLs at https://tr.tradingview.com/symbols/BIST-MANAS/
+2026-03-24 17:18:03 - Crawling https://tr.tradingview.com/symbols/BIST-FZLGY/ at depth 1
+2026-03-24 17:18:04 - Stored 360 unique words from https://tr.tradingview.com/symbols/BIST-FZLGY/
+2026-03-24 17:18:04 - Found 130 new URLs at https://tr.tradingview.com/symbols/BIST-FZLGY/
+2026-03-24 17:18:04 - Crawling https://tr.tradingview.com/symbols/BIST-DOGUB/ at depth 1
+2026-03-24 17:18:05 - Stored 342 unique words from https://tr.tradingview.com/symbols/BIST-DOGUB/
+2026-03-24 17:18:05 - Found 128 new URLs at https://tr.tradingview.com/symbols/BIST-DOGUB/
+2026-03-24 17:18:05 - Crawling https://tr.tradingview.com/symbols/BIST-YESIL/ at depth 1
+2026-03-24 17:18:07 - Stored 329 unique words from https://tr.tradingview.com/symbols/BIST-YESIL/
+2026-03-24 17:18:07 - Found 119 new URLs at https://tr.tradingview.com/symbols/BIST-YESIL/
+2026-03-24 17:18:07 - Crawling https://tr.tradingview.com/symbols/BIST-MCARD/ at depth 1
+2026-03-24 17:18:08 - Stored 171 unique words from https://tr.tradingview.com/symbols/BIST-MCARD/
+2026-03-24 17:18:08 - Found 89 new URLs at https://tr.tradingview.com/symbols/BIST-MCARD/
+2026-03-24 17:18:08 - Crawling https://tr.tradingview.com/symbols/BIST-ARTMS/ at depth 1
+2026-03-24 17:18:09 - Stored 340 unique words from https://tr.tradingview.com/symbols/BIST-ARTMS/
+2026-03-24 17:18:09 - Found 125 new URLs at https://tr.tradingview.com/symbols/BIST-ARTMS/
+2026-03-24 17:18:10 - Crawling https://tr.tradingview.com/markets/stocks-turkey/market-movers-gainers/ at depth 1
+2026-03-24 17:18:11 - Stored 456 unique words from https://tr.tradingview.com/markets/stocks-turkey/market-movers-gainers/
+2026-03-24 17:18:11 - Found 195 new URLs at https://tr.tradingview.com/markets/stocks-turkey/market-movers-gainers/
+2026-03-24 17:18:11 - Crawling https://tr.tradingview.com/markets/stocks-turkey/market-movers-losers/ at depth 1
+2026-03-24 17:18:13 - Stored 455 unique words from https://tr.tradingview.com/markets/stocks-turkey/market-movers-losers/
+2026-03-24 17:18:13 - Found 209 new URLs at https://tr.tradingview.com/markets/stocks-turkey/market-movers-losers/
+2026-03-24 17:18:13 - Crawling https://tr.tradingview.com/earnings-calendar/?countries=tr at depth 1
+2026-03-24 17:18:14 - Stored 125 unique words from https://tr.tradingview.com/earnings-calendar/?countries=tr
+2026-03-24 17:18:14 - Found 6 new URLs at https://tr.tradingview.com/earnings-calendar/?countries=tr
+2026-03-24 17:18:14 - Crawling https://tr.tradingview.com/ipo-calendar/?countries=tr at depth 1
+2026-03-24 17:18:15 - Stored 216 unique words from https://tr.tradingview.com/ipo-calendar/?countries=tr
+2026-03-24 17:18:15 - Found 7 new URLs at https://tr.tradingview.com/ipo-calendar/?countries=tr
+2026-03-24 17:18:15 - Crawling https://tr.tradingview.com/markets/stocks-turkey/news/ at depth 1
+2026-03-24 17:18:16 - Stored 100 unique words from https://tr.tradingview.com/markets/stocks-turkey/news/
+2026-03-24 17:18:16 - Found 73 new URLs at https://tr.tradingview.com/markets/stocks-turkey/news/
+2026-03-24 17:18:16 - Crawling https://tr.tradingview.com/markets/cryptocurrencies/ at depth 1
+2026-03-24 17:18:17 - Stored 575 unique words from https://tr.tradingview.com/markets/cryptocurrencies/
+2026-03-24 17:18:17 - Found 163 new URLs at https://tr.tradingview.com/markets/cryptocurrencies/
+2026-03-24 17:18:18 - Crawling https://tr.tradingview.com/symbols/TAOUSDT/?exchange=BINANCE at depth 1
+2026-03-24 17:18:19 - Stored 365 unique words from https://tr.tradingview.com/symbols/TAOUSDT/?exchange=BINANCE
+2026-03-24 17:18:19 - Found 110 new URLs at https://tr.tradingview.com/symbols/TAOUSDT/?exchange=BINANCE
+2026-03-24 17:18:19 - Crawling https://tr.tradingview.com/symbols/LIGHTUSDT.P/?exchange=BINANCE at depth 1
+2026-03-24 17:18:20 - Stored 130 unique words from https://tr.tradingview.com/symbols/LIGHTUSDT.P/?exchange=BINANCE
+2026-03-24 17:18:20 - Found 86 new URLs at https://tr.tradingview.com/symbols/LIGHTUSDT.P/?exchange=BINANCE
+2026-03-24 17:18:20 - Crawling https://tr.tradingview.com/symbols/JTOUSDT.P/?exchange=BINANCE at depth 1
+2026-03-24 17:18:22 - Stored 243 unique words from https://tr.tradingview.com/symbols/JTOUSDT.P/?exchange=BINANCE
+2026-03-24 17:18:22 - Found 103 new URLs at https://tr.tradingview.com/symbols/JTOUSDT.P/?exchange=BINANCE
+2026-03-24 17:18:22 - Crawling https://tr.tradingview.com/symbols/FETUSDT/?exchange=BINANCE at depth 1
+2026-03-24 17:18:23 - Stored 354 unique words from https://tr.tradingview.com/symbols/FETUSDT/?exchange=BINANCE
+2026-03-24 17:18:23 - Found 112 new URLs at https://tr.tradingview.com/symbols/FETUSDT/?exchange=BINANCE
+2026-03-24 17:18:23 - Crawling https://tr.tradingview.com/symbols/DUSKUSDT.P/?exchange=BINANCE at depth 1
+2026-03-24 17:18:24 - Stored 234 unique words from https://tr.tradingview.com/symbols/DUSKUSDT.P/?exchange=BINANCE
+2026-03-24 17:18:24 - Found 104 new URLs at https://tr.tradingview.com/symbols/DUSKUSDT.P/?exchange=BINANCE
+2026-03-24 17:18:24 - Crawling https://tr.tradingview.com/symbols/APTUSDT/?exchange=BINANCE at depth 1
+2026-03-24 17:18:25 - Stored 357 unique words from https://tr.tradingview.com/symbols/APTUSDT/?exchange=BINANCE
+2026-03-24 17:18:25 - Found 111 new URLs at https://tr.tradingview.com/symbols/APTUSDT/?exchange=BINANCE
+2026-03-24 17:18:25 - Crawling https://tr.tradingview.com/symbols/RENDERUSDT/?exchange=BINANCE at depth 1
+2026-03-24 17:18:26 - Stored 352 unique words from https://tr.tradingview.com/symbols/RENDERUSDT/?exchange=BINANCE
+2026-03-24 17:18:26 - Found 111 new URLs at https://tr.tradingview.com/symbols/RENDERUSDT/?exchange=BINANCE
+2026-03-24 17:18:27 - Crawling https://tr.tradingview.com/symbols/BTRUSDT.P/?exchange=BINANCE at depth 1
+2026-03-24 17:18:28 - Stored 123 unique words from https://tr.tradingview.com/symbols/BTRUSDT.P/?exchange=BINANCE
+2026-03-24 17:18:28 - Found 85 new URLs at https://tr.tradingview.com/symbols/BTRUSDT.P/?exchange=BINANCE
+2026-03-24 17:18:28 - Crawling https://tr.tradingview.com/symbols/PIPPINUSDT.P/?exchange=BINANCE at depth 1
+2026-03-24 17:18:29 - Stored 166 unique words from https://tr.tradingview.com/symbols/PIPPINUSDT.P/?exchange=BINANCE
+2026-03-24 17:18:29 - Found 89 new URLs at https://tr.tradingview.com/symbols/PIPPINUSDT.P/?exchange=BINANCE
+2026-03-24 17:18:29 - Crawling https://tr.tradingview.com/symbols/ZROUSDT/?exchange=BINANCE at depth 1
+2026-03-24 17:18:30 - Stored 335 unique words from https://tr.tradingview.com/symbols/ZROUSDT/?exchange=BINANCE
+2026-03-24 17:18:30 - Found 112 new URLs at https://tr.tradingview.com/symbols/ZROUSDT/?exchange=BINANCE
+2026-03-24 17:18:30 - Crawling https://tr.tradingview.com/markets/cryptocurrencies/ideas/ at depth 1
+2026-03-24 17:18:32 - Stored 839 unique words from https://tr.tradingview.com/markets/cryptocurrencies/ideas/
+2026-03-24 17:18:32 - Found 159 new URLs at https://tr.tradingview.com/markets/cryptocurrencies/ideas/
+2026-03-24 17:18:32 - Crawling https://tr.tradingview.com/chart/TOTAL3/Pzlr4wmk/ at depth 1
+2026-03-24 17:18:33 - Stored 227 unique words from https://tr.tradingview.com/chart/TOTAL3/Pzlr4wmk/
+2026-03-24 17:18:33 - Found 86 new URLs at https://tr.tradingview.com/chart/TOTAL3/Pzlr4wmk/
+2026-03-24 17:18:33 - Crawling https://tr.tradingview.com/symbols/TOTAL3/ at depth 1
+2026-03-24 17:18:34 - Stored 315 unique words from https://tr.tradingview.com/symbols/TOTAL3/
+2026-03-24 17:18:34 - Found 97 new URLs at https://tr.tradingview.com/symbols/TOTAL3/
+2026-03-24 17:18:34 - Crawling https://tr.tradingview.com/u/Trade_Logic_AI/ at depth 1
+2026-03-24 17:18:36 - Stored 142 unique words from https://tr.tradingview.com/u/Trade_Logic_AI/
+2026-03-24 17:18:36 - Found 73 new URLs at https://tr.tradingview.com/u/Trade_Logic_AI/
+2026-03-24 17:18:36 - Crawling https://tr.tradingview.com/chart/BTCUSDT/Vn72AANE/ at depth 1
+2026-03-24 17:18:36 - Stored 178 unique words from https://tr.tradingview.com/chart/BTCUSDT/Vn72AANE/
+2026-03-24 17:18:36 - Found 84 new URLs at https://tr.tradingview.com/chart/BTCUSDT/Vn72AANE/
+2026-03-24 17:18:37 - Crawling https://tr.tradingview.com/chart/BOMEUSDT.P/qGEyD0x9/ at depth 1
+2026-03-24 17:18:38 - Stored 169 unique words from https://tr.tradingview.com/chart/BOMEUSDT.P/qGEyD0x9/
+2026-03-24 17:18:38 - Found 78 new URLs at https://tr.tradingview.com/chart/BOMEUSDT.P/qGEyD0x9/
+2026-03-24 17:18:38 - Crawling https://tr.tradingview.com/symbols/BOMEUSDT.P/ at depth 1
+2026-03-24 17:18:39 - Stored 276 unique words from https://tr.tradingview.com/symbols/BOMEUSDT.P/
+2026-03-24 17:18:39 - Found 106 new URLs at https://tr.tradingview.com/symbols/BOMEUSDT.P/
+2026-03-24 17:18:39 - Crawling https://tr.tradingview.com/u/AliHikmetHarun/ at depth 1
+2026-03-24 17:18:40 - Stored 107 unique words from https://tr.tradingview.com/u/AliHikmetHarun/
+2026-03-24 17:18:40 - Found 72 new URLs at https://tr.tradingview.com/u/AliHikmetHarun/
+2026-03-24 17:18:40 - Crawling https://tr.tradingview.com/chart/BTCUSD.P/F3x60Xhf/ at depth 1
+2026-03-24 17:18:41 - Stored 225 unique words from https://tr.tradingview.com/chart/BTCUSD.P/F3x60Xhf/
+2026-03-24 17:18:41 - Found 98 new URLs at https://tr.tradingview.com/chart/BTCUSD.P/F3x60Xhf/
+2026-03-24 17:18:41 - Crawling https://tr.tradingview.com/symbols/BTCUSD.P/ at depth 1
+2026-03-24 17:18:42 - Stored 241 unique words from https://tr.tradingview.com/symbols/BTCUSD.P/
+2026-03-24 17:18:42 - Found 104 new URLs at https://tr.tradingview.com/symbols/BTCUSD.P/
+2026-03-24 17:18:42 - Crawling https://tr.tradingview.com/u/BitCoinGuide/ at depth 1
+2026-03-24 17:18:44 - Stored 141 unique words from https://tr.tradingview.com/u/BitCoinGuide/
+2026-03-24 17:18:44 - Found 77 new URLs at https://tr.tradingview.com/u/BitCoinGuide/
+2026-03-24 17:18:44 - Crawling https://tr.tradingview.com/chart/BTCUSDT/1hTpWoVc/ at depth 1
+2026-03-24 17:18:45 - Stored 142 unique words from https://tr.tradingview.com/chart/BTCUSDT/1hTpWoVc/
+2026-03-24 17:18:45 - Found 75 new URLs at https://tr.tradingview.com/chart/BTCUSDT/1hTpWoVc/
+2026-03-24 17:18:45 - Crawling https://tr.tradingview.com/u/sayginoglu/ at depth 1
+2026-03-24 17:18:46 - Stored 105 unique words from https://tr.tradingview.com/u/sayginoglu/
+2026-03-24 17:18:46 - Found 71 new URLs at https://tr.tradingview.com/u/sayginoglu/
+2026-03-24 17:18:46 - Crawling https://tr.tradingview.com/chart/BTCUSDT.P/KRS1xXkk/ at depth 1
+2026-03-24 17:18:47 - Stored 194 unique words from https://tr.tradingview.com/chart/BTCUSDT.P/KRS1xXkk/
+2026-03-24 17:18:47 - Found 81 new URLs at https://tr.tradingview.com/chart/BTCUSDT.P/KRS1xXkk/
+2026-03-24 17:18:47 - Crawling https://tr.tradingview.com/symbols/BTCUSDT.P/ at depth 1
+2026-03-24 17:18:48 - Stored 291 unique words from https://tr.tradingview.com/symbols/BTCUSDT.P/
+2026-03-24 17:18:48 - Found 100 new URLs at https://tr.tradingview.com/symbols/BTCUSDT.P/
+2026-03-24 17:18:48 - Crawling https://tr.tradingview.com/u/MeTraderTr/ at depth 1
+2026-03-24 17:18:49 - Stored 107 unique words from https://tr.tradingview.com/u/MeTraderTr/
+2026-03-24 17:18:49 - Found 76 new URLs at https://tr.tradingview.com/u/MeTraderTr/
+2026-03-24 17:18:50 - Crawling https://tr.tradingview.com/chart/ETHUSDT.P/WYdYJjfy/ at depth 1
+2026-03-24 17:18:50 - Stored 150 unique words from https://tr.tradingview.com/chart/ETHUSDT.P/WYdYJjfy/
+2026-03-24 17:18:50 - Found 78 new URLs at https://tr.tradingview.com/chart/ETHUSDT.P/WYdYJjfy/
+2026-03-24 17:18:51 - Crawling https://tr.tradingview.com/symbols/ETHUSDT.P/ at depth 1
+2026-03-24 17:18:51 - Stored 296 unique words from https://tr.tradingview.com/symbols/ETHUSDT.P/
+2026-03-24 17:18:51 - Found 104 new URLs at https://tr.tradingview.com/symbols/ETHUSDT.P/
+2026-03-24 17:18:52 - Crawling https://tr.tradingview.com/u/OLCAYGOKTEPE/ at depth 1
+2026-03-24 17:18:53 - Stored 105 unique words from https://tr.tradingview.com/u/OLCAYGOKTEPE/
+2026-03-24 17:18:53 - Found 73 new URLs at https://tr.tradingview.com/u/OLCAYGOKTEPE/
+2026-03-24 17:18:53 - Crawling https://tr.tradingview.com/chart/BTCUSDT.P/vNbrHaPo/ at depth 1
+2026-03-24 17:18:54 - Stored 143 unique words from https://tr.tradingview.com/chart/BTCUSDT.P/vNbrHaPo/
+2026-03-24 17:18:54 - Found 76 new URLs at https://tr.tradingview.com/chart/BTCUSDT.P/vNbrHaPo/
+2026-03-24 17:18:54 - Crawling https://tr.tradingview.com/u/ozgurustaaa/ at depth 1
+2026-03-24 17:18:55 - Stored 103 unique words from https://tr.tradingview.com/u/ozgurustaaa/
+2026-03-24 17:18:55 - Found 71 new URLs at https://tr.tradingview.com/u/ozgurustaaa/
+2026-03-24 17:18:55 - Crawling https://tr.tradingview.com/chart/BTCUSDT/MuYcQr09/ at depth 1
+2026-03-24 17:18:56 - Stored 198 unique words from https://tr.tradingview.com/chart/BTCUSDT/MuYcQr09/
+2026-03-24 17:18:56 - Found 77 new URLs at https://tr.tradingview.com/chart/BTCUSDT/MuYcQr09/
+2026-03-24 17:18:56 - Crawling https://tr.tradingview.com/chart/LINKUSDT/gbXNidX9/ at depth 1
+2026-03-24 17:18:57 - Stored 132 unique words from https://tr.tradingview.com/chart/LINKUSDT/gbXNidX9/
+2026-03-24 17:18:57 - Found 78 new URLs at https://tr.tradingview.com/chart/LINKUSDT/gbXNidX9/
+2026-03-24 17:18:57 - Crawling https://tr.tradingview.com/symbols/LINKUSDT/ at depth 1
+2026-03-24 17:18:58 - Stored 325 unique words from https://tr.tradingview.com/symbols/LINKUSDT/
+2026-03-24 17:18:58 - Found 112 new URLs at https://tr.tradingview.com/symbols/LINKUSDT/
+2026-03-24 17:18:58 - Crawling https://tr.tradingview.com/u/ChartPattern618/ at depth 1
+2026-03-24 17:18:59 - Stored 114 unique words from https://tr.tradingview.com/u/ChartPattern618/
+2026-03-24 17:18:59 - Found 73 new URLs at https://tr.tradingview.com/u/ChartPattern618/
+2026-03-24 17:19:00 - Crawling https://tr.tradingview.com/markets/cryptocurrencies/prices-gainers/ at depth 1
+2026-03-24 17:19:01 - Stored 285 unique words from https://tr.tradingview.com/markets/cryptocurrencies/prices-gainers/
+2026-03-24 17:19:01 - Found 147 new URLs at https://tr.tradingview.com/markets/cryptocurrencies/prices-gainers/
+2026-03-24 17:19:01 - Crawling https://tr.tradingview.com/symbols/APTOUSD/?exchange=CRYPTO at depth 1
+2026-03-24 17:19:03 - Stored 308 unique words from https://tr.tradingview.com/symbols/APTOUSD/?exchange=CRYPTO
+2026-03-24 17:19:03 - Found 116 new URLs at https://tr.tradingview.com/symbols/APTOUSD/?exchange=CRYPTO
+2026-03-24 17:19:03 - Crawling https://tr.tradingview.com/symbols/GASUSD/?exchange=CRYPTO at depth 1
+2026-03-24 17:19:03 - Stored 303 unique words from https://tr.tradingview.com/symbols/GASUSD/?exchange=CRYPTO
+2026-03-24 17:19:03 - Found 114 new URLs at https://tr.tradingview.com/symbols/GASUSD/?exchange=CRYPTO
+2026-03-24 17:19:04 - Crawling https://tr.tradingview.com/symbols/ZROLUSD/?exchange=CRYPTO at depth 1
+2026-03-24 17:19:04 - Stored 258 unique words from https://tr.tradingview.com/symbols/ZROLUSD/?exchange=CRYPTO
+2026-03-24 17:19:04 - Found 109 new URLs at https://tr.tradingview.com/symbols/ZROLUSD/?exchange=CRYPTO
+2026-03-24 17:19:05 - Crawling https://tr.tradingview.com/symbols/STGUSD/?exchange=CRYPTO at depth 1
+2026-03-24 17:19:06 - Stored 267 unique words from https://tr.tradingview.com/symbols/STGUSD/?exchange=CRYPTO
+2026-03-24 17:19:06 - Found 109 new URLs at https://tr.tradingview.com/symbols/STGUSD/?exchange=CRYPTO
+2026-03-24 17:19:07 - Crawling https://tr.tradingview.com/symbols/TAOBUSD/?exchange=CRYPTO at depth 1
+2026-03-24 17:19:07 - Stored 280 unique words from https://tr.tradingview.com/symbols/TAOBUSD/?exchange=CRYPTO
+2026-03-24 17:19:07 - Found 110 new URLs at https://tr.tradingview.com/symbols/TAOBUSD/?exchange=CRYPTO
+2026-03-24 17:19:08 - Crawling https://tr.tradingview.com/symbols/BATUSD/?exchange=CRYPTO at depth 1
+2026-03-24 17:19:09 - Stored 344 unique words from https://tr.tradingview.com/symbols/BATUSD/?exchange=CRYPTO
+2026-03-24 17:19:09 - Found 128 new URLs at https://tr.tradingview.com/symbols/BATUSD/?exchange=CRYPTO
+2026-03-24 17:19:09 - Crawling https://tr.tradingview.com/markets/cryptocurrencies/prices-losers/ at depth 1
+2026-03-24 17:19:10 - Stored 358 unique words from https://tr.tradingview.com/markets/cryptocurrencies/prices-losers/
+2026-03-24 17:19:10 - Found 188 new URLs at https://tr.tradingview.com/markets/cryptocurrencies/prices-losers/
+2026-03-24 17:19:11 - Crawling https://tr.tradingview.com/symbols/SIRENUSD/?exchange=CRYPTO at depth 1
+2026-03-24 17:19:12 - Stored 249 unique words from https://tr.tradingview.com/symbols/SIRENUSD/?exchange=CRYPTO
+2026-03-24 17:19:12 - Found 104 new URLs at https://tr.tradingview.com/symbols/SIRENUSD/?exchange=CRYPTO
+2026-03-24 17:19:12 - Crawling https://tr.tradingview.com/symbols/COWUSD/?exchange=CRYPTO at depth 1
+2026-03-24 17:19:13 - Stored 257 unique words from https://tr.tradingview.com/symbols/COWUSD/?exchange=CRYPTO
+2026-03-24 17:19:13 - Found 106 new URLs at https://tr.tradingview.com/symbols/COWUSD/?exchange=CRYPTO
+2026-03-24 17:19:13 - Crawling https://tr.tradingview.com/symbols/BEATAUSD/?exchange=CRYPTO at depth 1
+2026-03-24 17:19:14 - Stored 238 unique words from https://tr.tradingview.com/symbols/BEATAUSD/?exchange=CRYPTO
+2026-03-24 17:19:14 - Found 107 new URLs at https://tr.tradingview.com/symbols/BEATAUSD/?exchange=CRYPTO
+2026-03-24 17:19:14 - Crawling https://tr.tradingview.com/symbols/FARTCOINUSD/?exchange=CRYPTO at depth 1
+2026-03-24 17:19:15 - Stored 254 unique words from https://tr.tradingview.com/symbols/FARTCOINUSD/?exchange=CRYPTO
+2026-03-24 17:19:15 - Found 104 new URLs at https://tr.tradingview.com/symbols/FARTCOINUSD/?exchange=CRYPTO
+2026-03-24 17:19:15 - Crawling https://tr.tradingview.com/symbols/VVVUSD/?exchange=CRYPTO at depth 1
+2026-03-24 17:19:16 - Stored 253 unique words from https://tr.tradingview.com/symbols/VVVUSD/?exchange=CRYPTO
+2026-03-24 17:19:16 - Found 106 new URLs at https://tr.tradingview.com/symbols/VVVUSD/?exchange=CRYPTO
+2026-03-24 17:19:17 - Crawling https://tr.tradingview.com/symbols/ATHAEUSD/?exchange=CRYPTO at depth 1
+2026-03-24 17:19:18 - Stored 276 unique words from https://tr.tradingview.com/symbols/ATHAEUSD/?exchange=CRYPTO
+2026-03-24 17:19:18 - Found 108 new URLs at https://tr.tradingview.com/symbols/ATHAEUSD/?exchange=CRYPTO
+2026-03-24 17:19:18 - Crawling https://tr.tradingview.com/markets/cryptocurrencies/news/ at depth 1
+2026-03-24 17:19:18 - Stored 100 unique words from https://tr.tradingview.com/markets/cryptocurrencies/news/
+2026-03-24 17:19:18 - Found 72 new URLs at https://tr.tradingview.com/markets/cryptocurrencies/news/
+2026-03-24 17:19:19 - Crawling https://tr.tradingview.com/markets/futures/ at depth 1
+2026-03-24 17:19:19 - Stored 472 unique words from https://tr.tradingview.com/markets/futures/
+2026-03-24 17:19:19 - Found 112 new URLs at https://tr.tradingview.com/markets/futures/
+2026-03-24 17:19:20 - Crawling https://tr.tradingview.com/markets/futures/ideas/ at depth 1
+2026-03-24 17:19:21 - Stored 729 unique words from https://tr.tradingview.com/markets/futures/ideas/
+2026-03-24 17:19:21 - Found 141 new URLs at https://tr.tradingview.com/markets/futures/ideas/
+2026-03-24 17:19:22 - Crawling https://tr.tradingview.com/chart/XAUUSD/dCIRPwD3/ at depth 1
+2026-03-24 17:19:22 - Stored 117 unique words from https://tr.tradingview.com/chart/XAUUSD/dCIRPwD3/
+2026-03-24 17:19:22 - Found 78 new URLs at https://tr.tradingview.com/chart/XAUUSD/dCIRPwD3/
+2026-03-24 17:19:23 - Crawling https://tr.tradingview.com/u/CryptoJawern/ at depth 1
+2026-03-24 17:19:23 - Stored 110 unique words from https://tr.tradingview.com/u/CryptoJawern/
+2026-03-24 17:19:23 - Found 75 new URLs at https://tr.tradingview.com/u/CryptoJawern/
+2026-03-24 17:19:24 - Crawling https://tr.tradingview.com/chart/GOLD/JnbLU6EA/ at depth 1
+2026-03-24 17:19:25 - Stored 152 unique words from https://tr.tradingview.com/chart/GOLD/JnbLU6EA/
+2026-03-24 17:19:25 - Found 79 new URLs at https://tr.tradingview.com/chart/GOLD/JnbLU6EA/
+2026-03-24 17:19:25 - Crawling https://tr.tradingview.com/u/traderOzanARMAN/ at depth 1
+2026-03-24 17:19:26 - Stored 108 unique words from https://tr.tradingview.com/u/traderOzanARMAN/
+2026-03-24 17:19:26 - Found 74 new URLs at https://tr.tradingview.com/u/traderOzanARMAN/
+2026-03-24 17:19:26 - Crawling https://tr.tradingview.com/chart/XAUUSD/EQ0Jd6cK/ at depth 1
+2026-03-24 17:19:27 - Stored 156 unique words from https://tr.tradingview.com/chart/XAUUSD/EQ0Jd6cK/
+2026-03-24 17:19:27 - Found 84 new URLs at https://tr.tradingview.com/chart/XAUUSD/EQ0Jd6cK/
+2026-03-24 17:19:27 - Crawling https://tr.tradingview.com/chart/XAUUSD/bEJNj85f/ at depth 1
+2026-03-24 17:19:28 - Stored 206 unique words from https://tr.tradingview.com/chart/XAUUSD/bEJNj85f/
+2026-03-24 17:19:28 - Found 80 new URLs at https://tr.tradingview.com/chart/XAUUSD/bEJNj85f/
+2026-03-24 17:19:29 - Crawling https://tr.tradingview.com/chart/XAUUSD/xgD82eL8/ at depth 1
+2026-03-24 17:19:29 - Stored 195 unique words from https://tr.tradingview.com/chart/XAUUSD/xgD82eL8/
+2026-03-24 17:19:29 - Found 75 new URLs at https://tr.tradingview.com/chart/XAUUSD/xgD82eL8/
+2026-03-24 17:19:30 - Crawling https://tr.tradingview.com/markets/futures/quotes-energy/ at depth 1
+2026-03-24 17:19:31 - Stored 207 unique words from https://tr.tradingview.com/markets/futures/quotes-energy/
+2026-03-24 17:19:31 - Found 124 new URLs at https://tr.tradingview.com/markets/futures/quotes-energy/
+2026-03-24 17:19:31 - Crawling https://tr.tradingview.com/symbols/ICEEUR-BRN1!/ at depth 1
+2026-03-24 17:19:32 - Stored 247 unique words from https://tr.tradingview.com/symbols/ICEEUR-BRN1!/
+2026-03-24 17:19:32 - Found 116 new URLs at https://tr.tradingview.com/symbols/ICEEUR-BRN1!/
+2026-03-24 17:19:32 - Crawling https://tr.tradingview.com/symbols/NYMEX-RB1!/ at depth 1
+2026-03-24 17:19:34 - Stored 237 unique words from https://tr.tradingview.com/symbols/NYMEX-RB1!/
+2026-03-24 17:19:34 - Found 111 new URLs at https://tr.tradingview.com/symbols/NYMEX-RB1!/
+2026-03-24 17:19:34 - Crawling https://tr.tradingview.com/symbols/NYMEX-HO1!/ at depth 1
+2026-03-24 17:19:35 - Stored 178 unique words from https://tr.tradingview.com/symbols/NYMEX-HO1!/
+2026-03-24 17:19:35 - Found 102 new URLs at https://tr.tradingview.com/symbols/NYMEX-HO1!/
+2026-03-24 17:19:36 - Crawling https://tr.tradingview.com/symbols/NYMEX-AEZ1!/ at depth 1
+2026-03-24 17:19:37 - Stored 163 unique words from https://tr.tradingview.com/symbols/NYMEX-AEZ1!/
+2026-03-24 17:19:37 - Found 89 new URLs at https://tr.tradingview.com/symbols/NYMEX-AEZ1!/
+2026-03-24 17:19:37 - Crawling https://tr.tradingview.com/markets/futures/quotes-metals/ at depth 1
+2026-03-24 17:19:38 - Stored 189 unique words from https://tr.tradingview.com/markets/futures/quotes-metals/
+2026-03-24 17:19:38 - Found 156 new URLs at https://tr.tradingview.com/markets/futures/quotes-metals/
+2026-03-24 17:19:38 - Crawling https://tr.tradingview.com/symbols/BIST-XAUUSD1!/ at depth 1
+2026-03-24 17:19:39 - Stored 272 unique words from https://tr.tradingview.com/symbols/BIST-XAUUSD1!/
+2026-03-24 17:19:39 - Found 108 new URLs at https://tr.tradingview.com/symbols/BIST-XAUUSD1!/
+2026-03-24 17:19:39 - Crawling https://tr.tradingview.com/symbols/BIST-XAGUSD1!/ at depth 1
+2026-03-24 17:19:41 - Stored 269 unique words from https://tr.tradingview.com/symbols/BIST-XAGUSD1!/
+2026-03-24 17:19:41 - Found 107 new URLs at https://tr.tradingview.com/symbols/BIST-XAGUSD1!/
+2026-03-24 17:19:41 - Crawling https://tr.tradingview.com/symbols/BIST-XAUTRY1!/ at depth 1
+2026-03-24 17:19:42 - Stored 273 unique words from https://tr.tradingview.com/symbols/BIST-XAUTRY1!/
+2026-03-24 17:19:42 - Found 107 new URLs at https://tr.tradingview.com/symbols/BIST-XAUTRY1!/
+2026-03-24 17:19:43 - Crawling https://tr.tradingview.com/symbols/BIST-XPDUSD1!/ at depth 1
+2026-03-24 17:19:43 - Stored 245 unique words from https://tr.tradingview.com/symbols/BIST-XPDUSD1!/
+2026-03-24 17:19:43 - Found 103 new URLs at https://tr.tradingview.com/symbols/BIST-XPDUSD1!/
+2026-03-24 17:19:44 - Crawling https://tr.tradingview.com/symbols/BIST-XPTUSD1!/ at depth 1
+2026-03-24 17:19:45 - Stored 324 unique words from https://tr.tradingview.com/symbols/BIST-XPTUSD1!/
+2026-03-24 17:19:45 - Found 108 new URLs at https://tr.tradingview.com/symbols/BIST-XPTUSD1!/
+2026-03-24 17:19:46 - Crawling https://tr.tradingview.com/symbols/LME-CA1!/ at depth 1
+2026-03-24 17:19:47 - Stored 286 unique words from https://tr.tradingview.com/symbols/LME-CA1!/
+2026-03-24 17:19:47 - Found 117 new URLs at https://tr.tradingview.com/symbols/LME-CA1!/
+2026-03-24 17:19:47 - Crawling https://tr.tradingview.com/markets/futures/news/ at depth 1
+2026-03-24 17:19:48 - Stored 98 unique words from https://tr.tradingview.com/markets/futures/news/
+2026-03-24 17:19:48 - Found 72 new URLs at https://tr.tradingview.com/markets/futures/news/
+2026-03-24 17:19:48 - Crawling https://tr.tradingview.com/markets/currencies/ at depth 1
+2026-03-24 17:19:49 - Stored 439 unique words from https://tr.tradingview.com/markets/currencies/
+2026-03-24 17:19:49 - Found 135 new URLs at https://tr.tradingview.com/markets/currencies/
+2026-03-24 17:19:49 - Crawling https://tr.tradingview.com/markets/currencies/ideas/ at depth 1
+2026-03-24 17:19:51 - Stored 390 unique words from https://tr.tradingview.com/markets/currencies/ideas/
+2026-03-24 17:19:51 - Found 154 new URLs at https://tr.tradingview.com/markets/currencies/ideas/
+2026-03-24 17:19:51 - Crawling https://tr.tradingview.com/chart/USDJPY/jHK53Jah/ at depth 1
+2026-03-24 17:19:52 - Stored 172 unique words from https://tr.tradingview.com/chart/USDJPY/jHK53Jah/
+2026-03-24 17:19:52 - Found 79 new URLs at https://tr.tradingview.com/chart/USDJPY/jHK53Jah/
+2026-03-24 17:19:52 - Crawling https://tr.tradingview.com/symbols/USDJPY/ at depth 1
+2026-03-24 17:19:53 - Stored 311 unique words from https://tr.tradingview.com/symbols/USDJPY/
+2026-03-24 17:19:53 - Found 111 new URLs at https://tr.tradingview.com/symbols/USDJPY/
+2026-03-24 17:19:53 - Crawling https://tr.tradingview.com/u/TraderCatFX/ at depth 1
+2026-03-24 17:19:54 - Stored 115 unique words from https://tr.tradingview.com/u/TraderCatFX/
+2026-03-24 17:19:54 - Found 73 new URLs at https://tr.tradingview.com/u/TraderCatFX/
+2026-03-24 17:19:55 - Crawling https://tr.tradingview.com/chart/EURUSD/52Epasr6/ at depth 1
+2026-03-24 17:19:55 - Stored 121 unique words from https://tr.tradingview.com/chart/EURUSD/52Epasr6/
+2026-03-24 17:19:55 - Found 74 new URLs at https://tr.tradingview.com/chart/EURUSD/52Epasr6/
+2026-03-24 17:19:56 - Crawling https://tr.tradingview.com/u/L3Fx/ at depth 1
+2026-03-24 17:19:56 - Stored 105 unique words from https://tr.tradingview.com/u/L3Fx/
+2026-03-24 17:19:56 - Found 71 new URLs at https://tr.tradingview.com/u/L3Fx/
+2026-03-24 17:19:57 - Crawling https://tr.tradingview.com/chart/GBPJPY/oJY1UnW9/ at depth 1
+2026-03-24 17:19:58 - Stored 127 unique words from https://tr.tradingview.com/chart/GBPJPY/oJY1UnW9/
+2026-03-24 17:19:58 - Found 76 new URLs at https://tr.tradingview.com/chart/GBPJPY/oJY1UnW9/
+2026-03-24 17:19:58 - Crawling https://tr.tradingview.com/symbols/GBPJPY/ at depth 1
+2026-03-24 17:19:58 - Stored 346 unique words from https://tr.tradingview.com/symbols/GBPJPY/
+2026-03-24 17:19:58 - Found 111 new URLs at https://tr.tradingview.com/symbols/GBPJPY/
+2026-03-24 17:19:59 - Crawling https://tr.tradingview.com/u/aajlann/ at depth 1
+2026-03-24 17:20:00 - Stored 106 unique words from https://tr.tradingview.com/u/aajlann/
+2026-03-24 17:20:00 - Found 71 new URLs at https://tr.tradingview.com/u/aajlann/
+2026-03-24 17:20:00 - Crawling https://tr.tradingview.com/chart/NZDUSD/gIeQnRxb/ at depth 1
+2026-03-24 17:20:01 - Stored 129 unique words from https://tr.tradingview.com/chart/NZDUSD/gIeQnRxb/
+2026-03-24 17:20:01 - Found 77 new URLs at https://tr.tradingview.com/chart/NZDUSD/gIeQnRxb/
+2026-03-24 17:20:01 - Crawling https://tr.tradingview.com/symbols/NZDUSD/ at depth 1
+2026-03-24 17:20:02 - Stored 327 unique words from https://tr.tradingview.com/symbols/NZDUSD/
+2026-03-24 17:20:02 - Found 110 new URLs at https://tr.tradingview.com/symbols/NZDUSD/
+2026-03-24 17:20:03 - Crawling https://tr.tradingview.com/u/nbnes_/ at depth 1
+2026-03-24 17:20:04 - Stored 105 unique words from https://tr.tradingview.com/u/nbnes_/
+2026-03-24 17:20:04 - Found 72 new URLs at https://tr.tradingview.com/u/nbnes_/
+2026-03-24 17:20:04 - Crawling https://tr.tradingview.com/chart/GBPUSD/jGqsZRAs/ at depth 1
+2026-03-24 17:20:05 - Stored 150 unique words from https://tr.tradingview.com/chart/GBPUSD/jGqsZRAs/
+2026-03-24 17:20:05 - Found 76 new URLs at https://tr.tradingview.com/chart/GBPUSD/jGqsZRAs/
+2026-03-24 17:20:05 - Crawling https://tr.tradingview.com/symbols/GBPUSD/ at depth 1
+2026-03-24 17:20:07 - Stored 347 unique words from https://tr.tradingview.com/symbols/GBPUSD/
+2026-03-24 17:20:07 - Found 109 new URLs at https://tr.tradingview.com/symbols/GBPUSD/
+2026-03-24 17:20:07 - Crawling https://tr.tradingview.com/u/Trader_Murat/ at depth 1
+2026-03-24 17:20:08 - Stored 105 unique words from https://tr.tradingview.com/u/Trader_Murat/
+2026-03-24 17:20:08 - Found 71 new URLs at https://tr.tradingview.com/u/Trader_Murat/
+2026-03-24 17:20:08 - Crawling https://tr.tradingview.com/chart/EURUSD/JZ9CCeLI/ at depth 1
+2026-03-24 17:20:09 - Stored 191 unique words from https://tr.tradingview.com/chart/EURUSD/JZ9CCeLI/
+2026-03-24 17:20:09 - Found 80 new URLs at https://tr.tradingview.com/chart/EURUSD/JZ9CCeLI/
+2026-03-24 17:20:09 - Crawling https://tr.tradingview.com/u/Elite_TeamTrade/ at depth 1
+2026-03-24 17:20:10 - Stored 107 unique words from https://tr.tradingview.com/u/Elite_TeamTrade/
+2026-03-24 17:20:10 - Found 75 new URLs at https://tr.tradingview.com/u/Elite_TeamTrade/
+2026-03-24 17:20:10 - Crawling https://tr.tradingview.com/chart/AUDJPY/bT5EpzXD/ at depth 1
+2026-03-24 17:20:11 - Stored 204 unique words from https://tr.tradingview.com/chart/AUDJPY/bT5EpzXD/
+2026-03-24 17:20:11 - Found 74 new URLs at https://tr.tradingview.com/chart/AUDJPY/bT5EpzXD/
+2026-03-24 17:20:11 - Crawling https://tr.tradingview.com/symbols/AUDJPY/ at depth 1
+2026-03-24 17:20:12 - Stored 384 unique words from https://tr.tradingview.com/symbols/AUDJPY/
+2026-03-24 17:20:12 - Found 108 new URLs at https://tr.tradingview.com/symbols/AUDJPY/
+2026-03-24 17:20:12 - Crawling https://tr.tradingview.com/u/yusuf530/ at depth 1
+2026-03-24 17:20:14 - Stored 105 unique words from https://tr.tradingview.com/u/yusuf530/
+2026-03-24 17:20:14 - Found 71 new URLs at https://tr.tradingview.com/u/yusuf530/
+2026-03-24 17:20:14 - Crawling https://tr.tradingview.com/markets/currencies/rates-major/ at depth 1
+2026-03-24 17:20:15 - Stored 142 unique words from https://tr.tradingview.com/markets/currencies/rates-major/
+2026-03-24 17:20:15 - Found 88 new URLs at https://tr.tradingview.com/markets/currencies/rates-major/
+2026-03-24 17:20:15 - Crawling https://tr.tradingview.com/symbols/EURUSD/?exchange=FX_IDC at depth 1
+2026-03-24 17:20:16 - Stored 322 unique words from https://tr.tradingview.com/symbols/EURUSD/?exchange=FX_IDC
+2026-03-24 17:20:16 - Found 97 new URLs at https://tr.tradingview.com/symbols/EURUSD/?exchange=FX_IDC
+2026-03-24 17:20:16 - Crawling https://tr.tradingview.com/symbols/JPYUSD/?exchange=FX_IDC at depth 1
+2026-03-24 17:20:17 - Stored 301 unique words from https://tr.tradingview.com/symbols/JPYUSD/?exchange=FX_IDC
+2026-03-24 17:20:17 - Found 100 new URLs at https://tr.tradingview.com/symbols/JPYUSD/?exchange=FX_IDC
+2026-03-24 17:20:17 - Crawling https://tr.tradingview.com/symbols/GBPUSD/?exchange=FX_IDC at depth 1
+2026-03-24 17:20:18 - Stored 347 unique words from https://tr.tradingview.com/symbols/GBPUSD/?exchange=FX_IDC
+2026-03-24 17:20:18 - Found 102 new URLs at https://tr.tradingview.com/symbols/GBPUSD/?exchange=FX_IDC
+2026-03-24 17:20:19 - Crawling https://tr.tradingview.com/symbols/AUDUSD/?exchange=FX_IDC at depth 1
+2026-03-24 17:20:19 - Stored 321 unique words from https://tr.tradingview.com/symbols/AUDUSD/?exchange=FX_IDC
+2026-03-24 17:20:19 - Found 106 new URLs at https://tr.tradingview.com/symbols/AUDUSD/?exchange=FX_IDC
+2026-03-24 17:20:20 - Crawling https://tr.tradingview.com/symbols/CHFUSD/?exchange=FX_IDC at depth 1
+2026-03-24 17:20:21 - Stored 306 unique words from https://tr.tradingview.com/symbols/CHFUSD/?exchange=FX_IDC
+2026-03-24 17:20:21 - Found 103 new URLs at https://tr.tradingview.com/symbols/CHFUSD/?exchange=FX_IDC
+2026-03-24 17:20:21 - Crawling https://tr.tradingview.com/symbols/CADUSD/?exchange=FX_IDC at depth 1
+2026-03-24 17:20:22 - Stored 310 unique words from https://tr.tradingview.com/symbols/CADUSD/?exchange=FX_IDC
+2026-03-24 17:20:22 - Found 104 new URLs at https://tr.tradingview.com/symbols/CADUSD/?exchange=FX_IDC
+2026-03-24 17:20:22 - Crawling https://tr.tradingview.com/symbols/NZDUSD/?exchange=FX_IDC at depth 1
+2026-03-24 17:20:23 - Stored 327 unique words from https://tr.tradingview.com/symbols/NZDUSD/?exchange=FX_IDC
+2026-03-24 17:20:23 - Found 103 new URLs at https://tr.tradingview.com/symbols/NZDUSD/?exchange=FX_IDC
+2026-03-24 17:20:23 - Crawling https://tr.tradingview.com/symbols/TRYUSD/?exchange=FX_IDC at depth 1
+2026-03-24 17:20:24 - Stored 305 unique words from https://tr.tradingview.com/symbols/TRYUSD/?exchange=FX_IDC
+2026-03-24 17:20:24 - Found 105 new URLs at https://tr.tradingview.com/symbols/TRYUSD/?exchange=FX_IDC
+2026-03-24 17:20:25 - Crawling https://tr.tradingview.com/markets/currencies/news/ at depth 1
+2026-03-24 17:20:26 - Stored 99 unique words from https://tr.tradingview.com/markets/currencies/news/
+2026-03-24 17:20:26 - Found 72 new URLs at https://tr.tradingview.com/markets/currencies/news/
+2026-03-24 17:20:26 - Crawling https://tr.tradingview.com/markets/world-economy/ at depth 1
+2026-03-24 17:20:27 - Stored 504 unique words from https://tr.tradingview.com/markets/world-economy/
+2026-03-24 17:20:27 - Found 157 new URLs at https://tr.tradingview.com/markets/world-economy/
+2026-03-24 17:20:27 - Crawling https://tr.tradingview.com/markets/world-economy/charts-global-trends/ at depth 1
+2026-03-24 17:20:28 - Stored 149 unique words from https://tr.tradingview.com/markets/world-economy/charts-global-trends/
+2026-03-24 17:20:28 - Found 80 new URLs at https://tr.tradingview.com/markets/world-economy/charts-global-trends/
+2026-03-24 17:20:29 - Crawling https://tr.tradingview.com/economic-calendar/ at depth 1
+2026-03-24 17:20:30 - Stored 285 unique words from https://tr.tradingview.com/economic-calendar/
+2026-03-24 17:20:30 - Found 5 new URLs at https://tr.tradingview.com/economic-calendar/
+2026-03-24 17:20:30 - Crawling https://tr.tradingview.com/widget-docs/widgets/calendars/economic-calendar/ at depth 1
+2026-03-24 17:20:31 - Stored 166 unique words from https://tr.tradingview.com/widget-docs/widgets/calendars/economic-calendar/
+2026-03-24 17:20:31 - Found 0 new URLs at https://tr.tradingview.com/widget-docs/widgets/calendars/economic-calendar/
+2026-03-24 17:20:31 - Crawling https://tr.tradingview.com/?solution=43000701943 at depth 1
+2026-03-24 17:20:32 - Stored 1017 unique words from https://tr.tradingview.com/?solution=43000701943
+2026-03-24 17:20:32 - Found 75 new URLs at https://tr.tradingview.com/?solution=43000701943
+2026-03-24 17:20:32 - Crawling https://tr.tradingview.com/broker/TradeStation/ at depth 1
+2026-03-24 17:20:33 - Stored 459 unique words from https://tr.tradingview.com/broker/TradeStation/
+2026-03-24 17:20:33 - Found 98 new URLs at https://tr.tradingview.com/broker/TradeStation/
+2026-03-24 17:20:34 - Crawling https://tr.tradingview.com/broker/OKX/ at depth 1
+2026-03-24 17:20:35 - Stored 532 unique words from https://tr.tradingview.com/broker/OKX/
+2026-03-24 17:20:35 - Found 108 new URLs at https://tr.tradingview.com/broker/OKX/
+2026-03-24 17:20:35 - Crawling https://tr.tradingview.com/broker/Bybit/ at depth 1
+2026-03-24 17:20:36 - Stored 532 unique words from https://tr.tradingview.com/broker/Bybit/
+2026-03-24 17:20:36 - Found 109 new URLs at https://tr.tradingview.com/broker/Bybit/
+2026-03-24 17:20:36 - Crawling https://tr.tradingview.com/broker/AMP_Futures/ at depth 1
+2026-03-24 17:20:37 - Stored 438 unique words from https://tr.tradingview.com/broker/AMP_Futures/
+2026-03-24 17:20:37 - Found 96 new URLs at https://tr.tradingview.com/broker/AMP_Futures/
+2026-03-24 17:20:37 - Crawling https://x.com/tradingview/ at depth 1
+2026-03-24 17:20:38 - Stored 26 unique words from https://x.com/tradingview/
+2026-03-24 17:20:38 - Found 6 new URLs at https://x.com/tradingview/
+2026-03-24 17:20:38 - Crawling https://www.facebook.com/tradingview/ at depth 1
+2026-03-24 17:20:39 - Stored 1 unique words from https://www.facebook.com/tradingview/
+2026-03-24 17:20:39 - Found 0 new URLs at https://www.facebook.com/tradingview/
+2026-03-24 17:20:39 - Crawling https://www.youtube.com/@TradingView at depth 1
+2026-03-24 17:20:40 - Stored 13 unique words from https://www.youtube.com/@TradingView
+2026-03-24 17:20:40 - Found 13 new URLs at https://www.youtube.com/@TradingView
+2026-03-24 17:20:41 - Crawling https://www.instagram.com/tradingview/ at depth 1
+2026-03-24 17:20:41 - Stored 5 unique words from https://www.instagram.com/tradingview/
+2026-03-24 17:20:41 - Found 0 new URLs at https://www.instagram.com/tradingview/
+2026-03-24 17:20:42 - Crawling https://www.linkedin.com/company/tradingview/ at depth 1
+2026-03-24 17:20:43 - Stored 575 unique words from https://www.linkedin.com/company/tradingview/
+2026-03-24 17:20:43 - Found 170 new URLs at https://www.linkedin.com/company/tradingview/
+2026-03-24 17:20:43 - Crawling https://t.me/tradingview/ at depth 1
+2026-03-24 17:20:45 - Stored 31 unique words from https://t.me/tradingview/
+2026-03-24 17:20:45 - Found 3 new URLs at https://t.me/tradingview/
+2026-03-24 17:20:45 - Crawling https://www.tiktok.com/@tradingview/ at depth 1
+2026-03-24 17:20:46 - Stored 4 unique words from https://www.tiktok.com/@tradingview/
+2026-03-24 17:20:46 - Found 0 new URLs at https://www.tiktok.com/@tradingview/
+2026-03-24 17:20:46 - Crawling https://www.reddit.com/r/TradingView/ at depth 1
+2026-03-24 17:20:47 - Stored 220 unique words from https://www.reddit.com/r/TradingView/
+2026-03-24 17:20:47 - Found 31 new URLs at https://www.reddit.com/r/TradingView/
+2026-03-24 17:20:47 - Crawling https://www.theice.com/market-data at depth 1
+2026-03-24 17:20:49 - Stored 486 unique words from https://www.theice.com/market-data
+2026-03-24 17:20:49 - Found 61 new URLs at https://www.theice.com/market-data
+2026-03-24 17:20:49 - Crawling https://www.quartr.com at depth 1
+2026-03-24 17:20:50 - Stored 430 unique words from https://www.quartr.com
+2026-03-24 17:20:50 - Found 46 new URLs at https://www.quartr.com
+2026-03-24 17:20:50 - Crawling https://tr.tradingview.com/screener/ at depth 1
+2026-03-24 17:20:51 - Stored 12 unique words from https://tr.tradingview.com/screener/
+2026-03-24 17:20:51 - Found 0 new URLs at https://tr.tradingview.com/screener/
+2026-03-24 17:20:51 - Crawling https://tr.tradingview.com/etf-screener/ at depth 1
+2026-03-24 17:20:52 - Stored 10 unique words from https://tr.tradingview.com/etf-screener/
+2026-03-24 17:20:52 - Found 0 new URLs at https://tr.tradingview.com/etf-screener/
+2026-03-24 17:20:52 - Crawling https://tr.tradingview.com/bond-screener/ at depth 1
+2026-03-24 17:20:53 - Stored 11 unique words from https://tr.tradingview.com/bond-screener/
+2026-03-24 17:20:53 - Found 0 new URLs at https://tr.tradingview.com/bond-screener/
+2026-03-24 17:20:53 - Crawling https://tr.tradingview.com/crypto-coins-screener/ at depth 1
+2026-03-24 17:20:54 - Stored 11 unique words from https://tr.tradingview.com/crypto-coins-screener/
+2026-03-24 17:20:54 - Found 0 new URLs at https://tr.tradingview.com/crypto-coins-screener/
+2026-03-24 17:20:54 - Crawling https://tr.tradingview.com/cex-screener/ at depth 1
+2026-03-24 17:20:55 - Stored 11 unique words from https://tr.tradingview.com/cex-screener/
+2026-03-24 17:20:55 - Found 0 new URLs at https://tr.tradingview.com/cex-screener/
+2026-03-24 17:20:55 - Crawling https://tr.tradingview.com/dex-screener/ at depth 1
+2026-03-24 17:20:56 - Stored 12 unique words from https://tr.tradingview.com/dex-screener/
+2026-03-24 17:20:56 - Found 0 new URLs at https://tr.tradingview.com/dex-screener/
+2026-03-24 17:20:56 - Crawling https://tr.tradingview.com/pine-screener/ at depth 1
+2026-03-24 17:20:57 - Stored 10 unique words from https://tr.tradingview.com/pine-screener/
+2026-03-24 17:20:57 - Found 0 new URLs at https://tr.tradingview.com/pine-screener/
+2026-03-24 17:20:57 - Crawling https://tr.tradingview.com/heatmap/stock/ at depth 1
+2026-03-24 17:20:58 - Stored 9 unique words from https://tr.tradingview.com/heatmap/stock/
+2026-03-24 17:20:58 - Found 0 new URLs at https://tr.tradingview.com/heatmap/stock/
+2026-03-24 17:20:58 - Crawling https://tr.tradingview.com/heatmap/etf/ at depth 1
+2026-03-24 17:20:59 - Stored 10 unique words from https://tr.tradingview.com/heatmap/etf/
+2026-03-24 17:20:59 - Found 0 new URLs at https://tr.tradingview.com/heatmap/etf/
+2026-03-24 17:20:59 - Crawling https://tr.tradingview.com/heatmap/crypto/ at depth 1
+2026-03-24 17:21:00 - Stored 9 unique words from https://tr.tradingview.com/heatmap/crypto/
+2026-03-24 17:21:00 - Found 0 new URLs at https://tr.tradingview.com/heatmap/crypto/
+2026-03-24 17:21:00 - Crawling https://tr.tradingview.com/earnings-calendar/ at depth 1
+2026-03-24 17:21:01 - Stored 125 unique words from https://tr.tradingview.com/earnings-calendar/
+2026-03-24 17:21:01 - Found 6 new URLs at https://tr.tradingview.com/earnings-calendar/
+2026-03-24 17:21:01 - Crawling https://tr.tradingview.com/dividend-calendar/ at depth 1
+2026-03-24 17:21:03 - Stored 163 unique words from https://tr.tradingview.com/dividend-calendar/
+2026-03-24 17:21:03 - Found 6 new URLs at https://tr.tradingview.com/dividend-calendar/
+2026-03-24 17:21:03 - Crawling https://tr.tradingview.com/yield-curves/ at depth 1
+2026-03-24 17:21:04 - Stored 17 unique words from https://tr.tradingview.com/yield-curves/
+2026-03-24 17:21:04 - Found 0 new URLs at https://tr.tradingview.com/yield-curves/
+2026-03-24 17:21:04 - Crawling https://tr.tradingview.com/options/ at depth 1
+2026-03-24 17:21:05 - Stored 13 unique words from https://tr.tradingview.com/options/
+2026-03-24 17:21:05 - Found 0 new URLs at https://tr.tradingview.com/options/
+2026-03-24 17:21:05 - Crawling https://tr.tradingview.com/macro-maps/ at depth 1
+2026-03-24 17:21:06 - Stored 17 unique words from https://tr.tradingview.com/macro-maps/
+2026-03-24 17:21:06 - Found 0 new URLs at https://tr.tradingview.com/macro-maps/
+2026-03-24 17:21:06 - Crawling https://tr.tradingview.com/news-flow/ at depth 1
+2026-03-24 17:21:07 - Stored 19 unique words from https://tr.tradingview.com/news-flow/
+2026-03-24 17:21:07 - Found 0 new URLs at https://tr.tradingview.com/news-flow/
+2026-03-24 17:21:07 - Crawling https://www.tradingview.com/pine-script-docs/ at depth 1
+2026-03-24 17:21:08 - Stored 144 unique words from https://www.tradingview.com/pine-script-docs/
+2026-03-24 17:21:08 - Found 0 new URLs at https://www.tradingview.com/pine-script-docs/
+2026-03-24 17:21:09 - Crawling https://tr.tradingview.com/mobile/ at depth 1
+2026-03-24 17:21:10 - Stored 129 unique words from https://tr.tradingview.com/mobile/
+2026-03-24 17:21:10 - Found 62 new URLs at https://tr.tradingview.com/mobile/
+2026-03-24 17:21:10 - Crawling https://tr.tradingview.com/desktop/ at depth 1
+2026-03-24 17:21:11 - Stored 159 unique words from https://tr.tradingview.com/desktop/
+2026-03-24 17:21:11 - Found 45 new URLs at https://tr.tradingview.com/desktop/
+2026-03-24 17:21:12 - Crawling https://tr.tradingview.com/social-network/ at depth 1
+2026-03-24 17:21:13 - Stored 297 unique words from https://tr.tradingview.com/social-network/
+2026-03-24 17:21:13 - Found 62 new URLs at https://tr.tradingview.com/social-network/
+2026-03-24 17:21:13 - Crawling https://tr.tradingview.com/wall-of-love/ at depth 1
+2026-03-24 17:21:14 - Stored 112 unique words from https://tr.tradingview.com/wall-of-love/
+2026-03-24 17:21:14 - Found 76 new URLs at https://tr.tradingview.com/wall-of-love/
+2026-03-24 17:21:14 - Crawling https://tr.tradingview.com/share-your-love/?source=footer&feature=refer_friend at depth 1
+2026-03-24 17:21:15 - Stored 106 unique words from https://tr.tradingview.com/share-your-love/?source=footer&feature=refer_friend
+2026-03-24 17:21:15 - Found 38 new URLs at https://tr.tradingview.com/share-your-love/?source=footer&feature=refer_friend
+2026-03-24 17:21:15 - Crawling https://tr.tradingview.com/house-rules/ at depth 1
+2026-03-24 17:21:15 - Stored 392 unique words from https://tr.tradingview.com/house-rules/
+2026-03-24 17:21:15 - Found 42 new URLs at https://tr.tradingview.com/house-rules/
+2026-03-24 17:21:16 - Crawling https://tr.tradingview.com/moderators/ at depth 1
+2026-03-24 17:21:17 - Stored 174 unique words from https://tr.tradingview.com/moderators/
+2026-03-24 17:21:17 - Found 83 new URLs at https://tr.tradingview.com/moderators/
+2026-03-24 17:21:17 - Crawling https://tr.tradingview.com/ideas/?type=education at depth 1
+2026-03-24 17:21:18 - Stored 1819 unique words from https://tr.tradingview.com/ideas/?type=education
+2026-03-24 17:21:18 - Found 109 new URLs at https://tr.tradingview.com/ideas/?type=education
+2026-03-24 17:21:18 - Crawling https://tr.tradingview.com/pine-wizards/ at depth 1
+2026-03-24 17:21:19 - Stored 480 unique words from https://tr.tradingview.com/pine-wizards/
+2026-03-24 17:21:19 - Found 66 new URLs at https://tr.tradingview.com/pine-wizards/
+2026-03-24 17:21:20 - Crawling https://tr.tradingview.com/pine-script-freelancers/ at depth 1
+2026-03-24 17:21:21 - Stored 356 unique words from https://tr.tradingview.com/pine-script-freelancers/
+2026-03-24 17:21:21 - Found 55 new URLs at https://tr.tradingview.com/pine-script-freelancers/
+2026-03-24 17:21:21 - Crawling https://tr.tradingview.com/spaces/ at depth 1
+2026-03-24 17:21:22 - Stored 583 unique words from https://tr.tradingview.com/spaces/
+2026-03-24 17:21:22 - Found 70 new URLs at https://tr.tradingview.com/spaces/
+2026-03-24 17:21:22 - Crawling https://tr.tradingview.com/pricing/?source=footer&feature=pricing at depth 1
+2026-03-24 17:21:23 - Stored 436 unique words from https://tr.tradingview.com/pricing/?source=footer&feature=pricing
+2026-03-24 17:21:23 - Found 57 new URLs at https://tr.tradingview.com/pricing/?source=footer&feature=pricing
+2026-03-24 17:21:23 - Crawling https://tr.tradingview.com/data-coverage/ at depth 1
+2026-03-24 17:21:24 - Stored 798 unique words from https://tr.tradingview.com/data-coverage/
+2026-03-24 17:21:24 - Found 31 new URLs at https://tr.tradingview.com/data-coverage/
+2026-03-24 17:21:25 - Crawling https://tr.tradingview.com/gifts/ at depth 1
+2026-03-24 17:21:26 - Stored 189 unique words from https://tr.tradingview.com/gifts/
+2026-03-24 17:21:26 - Found 31 new URLs at https://tr.tradingview.com/gifts/
+2026-03-24 17:21:26 - Crawling https://tr.tradingview.com/trading/ at depth 1
+2026-03-24 17:21:27 - Stored 225 unique words from https://tr.tradingview.com/trading/
+2026-03-24 17:21:27 - Found 31 new URLs at https://tr.tradingview.com/trading/
+2026-03-24 17:21:27 - Crawling https://tr.tradingview.com/brokers/compare/ at depth 1
+2026-03-24 17:21:28 - Stored 240 unique words from https://tr.tradingview.com/brokers/compare/
+2026-03-24 17:21:28 - Found 54 new URLs at https://tr.tradingview.com/brokers/compare/
+2026-03-24 17:21:28 - Crawling https://tr.tradingview.com/cme/ at depth 1
+2026-03-24 17:21:29 - Stored 245 unique words from https://tr.tradingview.com/cme/
+2026-03-24 17:21:29 - Found 56 new URLs at https://tr.tradingview.com/cme/
+2026-03-24 17:21:30 - Crawling https://tr.tradingview.com/eurex/ at depth 1
+2026-03-24 17:21:30 - Stored 225 unique words from https://tr.tradingview.com/eurex/
+2026-03-24 17:21:30 - Found 56 new URLs at https://tr.tradingview.com/eurex/
+2026-03-24 17:21:31 - Crawling https://tr.tradingview.com/us-markets-bundle/ at depth 1
+2026-03-24 17:21:32 - Stored 129 unique words from https://tr.tradingview.com/us-markets-bundle/
+2026-03-24 17:21:32 - Found 24 new URLs at https://tr.tradingview.com/us-markets-bundle/
+2026-03-24 17:21:32 - Crawling https://tr.tradingview.com/about/ at depth 1
+2026-03-24 17:21:33 - Stored 228 unique words from https://tr.tradingview.com/about/
+2026-03-24 17:21:33 - Found 41 new URLs at https://tr.tradingview.com/about/
+2026-03-24 17:21:33 - Crawling https://www.tradingview.com/blog/tr/ at depth 1
+2026-03-24 17:21:34 - Stored 173 unique words from https://www.tradingview.com/blog/tr/
+2026-03-24 17:21:34 - Found 89 new URLs at https://www.tradingview.com/blog/tr/
+2026-03-24 17:21:34 - Crawling https://tr.tradingview.com/careers/ at depth 1
+2026-03-24 17:21:35 - Stored 212 unique words from https://tr.tradingview.com/careers/
+2026-03-24 17:21:35 - Found 40 new URLs at https://tr.tradingview.com/careers/
+2026-03-24 17:21:36 - Crawling https://tr.tradingview.com/media-kit/ at depth 1
+2026-03-24 17:21:37 - Stored 102 unique words from https://tr.tradingview.com/media-kit/
+2026-03-24 17:21:37 - Found 21 new URLs at https://tr.tradingview.com/media-kit/
+2026-03-24 17:21:37 - Crawling https://tradingviewstore.com/ at depth 1
+2026-03-24 17:21:38 - Stored 67 unique words from https://tradingviewstore.com/
+2026-03-24 17:21:38 - Found 18 new URLs at https://tradingviewstore.com/
+2026-03-24 17:21:39 - Crawling https://tr.tradingview.com/tarot-reading/ at depth 1
+2026-03-24 17:21:40 - Stored 309 unique words from https://tr.tradingview.com/tarot-reading/
+2026-03-24 17:21:40 - Found 20 new URLs at https://tr.tradingview.com/tarot-reading/
+2026-03-24 17:21:40 - Crawling https://tr.tradingview.com/tradetime/ at depth 1
+2026-03-24 17:21:41 - Stored 155 unique words from https://tr.tradingview.com/tradetime/
+2026-03-24 17:21:41 - Found 20 new URLs at https://tr.tradingview.com/tradetime/
+2026-03-24 17:21:41 - Reached max URL limit (300). Stopping.
+2026-03-24 17:21:41 - Crawl completed successfully
