@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🕷️ Web Crawler
 
 A web crawling platform built with Python Flask that indexes web content and provides a search API with relevance ranking. Designed for scalability on a single machine, using only Python's native libraries for the core crawling and parsing logic.
@@ -177,3 +178,6 @@ The system allows search while indexing through a simple but effective pattern:
 - The searcher reads those same files on each query (no in-memory cache).
 - This means every search reflects the latest indexed content with minimal delay.
 - For a production system, this would be replaced with a proper inverted index or search engine.
+=======
+# Web-Crawler
+>>>>>>> d4759abef1560cd82a6a692d4c0cbe1fbe372489
